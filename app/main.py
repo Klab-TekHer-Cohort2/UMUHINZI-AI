@@ -7,6 +7,8 @@ Current endpoints:
 - `POST /asr`      audio upload -> Sunbird/NVIDIA/mock transcription -> diagnosis
 - `POST /tts`      Kinyarwanda text -> audio (Sunbird/mock)
 - `GET  /tts/audio/{key}` cached audio used by Africa's Talking `<Play>`
+- `GET  /web-call/locations` demo district/sector lists for the Call tab
+- `POST /web-call/turn` dashboard web phone: greeting or one recorded turn
 - `POST /register` register a farmer or cooperative (phone is hashed)
 - `GET  /alerts`   outbreak alerts (active by default)
 - `GET  /reports`  recent (hashed) diagnoses for the dashboard
@@ -28,9 +30,10 @@ from pydantic import BaseModel, Field
 from app import __version__, config
 from app.db import storage
 from app.i18n import rw
+from app.locations import DISTRICT_NAMES, SECTOR_NAMES
 from app.ml.diagnosis import build_reply, diagnose, diagnose_and_reply, list_pests
 from app.services import alerts as alert_service
-from app.services import asr, tts, ussd, voice
+from app.services import asr, tts, ussd, voice, web_call
 
 logger = logging.getLogger(__name__)
 
@@ -131,6 +134,12 @@ def health() -> dict:
         "asr_fallback": config.ASR_FALLBACK,
         "nemo_available": asr.nemo_is_available(),
         "tts_backend": config.TTS_BACKEND,
+        "tts_fallback": config.TTS_FALLBACK,
+        "mms_available": tts.mms_is_available(),
+        "kinyaflex_available": tts.kinyaflex_is_available(),
+        "kinyaflex_speaker": config.KINYAFLEX_SPEAKER,
+        "kinyaflex_device": config.KINYAFLEX_DEVICE,
+        "kinyaflex_model_loaded": tts.kinyaflex_model_loaded(),
         # Boolean only - the Sunbird token itself is never returned.
         "sunbird_configured": config.sunbird_is_configured(),
     }
@@ -150,7 +159,7 @@ def diagnose_text(request: DiagnoseRequest) -> dict:
     number). When a pest crosses the outbreak threshold in a sector, a
     Kinyarwanda alert is stored and logged in dry-run mode.
     """
-    result = diagnose(request.text)
+    result = diagnose(request.text, session_id=request.session_id)
     reporter_hash = storage.hash_identifier(request.phone or request.session_id)
 
     storage.save_diagnosis(
@@ -251,6 +260,65 @@ def transcribe_audio(audio: UploadFile = File(...)) -> dict:
         }
 
     return {"transcription": text, **diagnose_and_reply(text)}
+
+
+@app.get("/web-call/locations")
+def web_call_locations() -> dict:
+    """Return the demo district/sector lists used by the Call tab."""
+    return {"districts": DISTRICT_NAMES, "sectors": SECTOR_NAMES}
+
+
+@app.post("/web-call/turn")
+def web_call_turn(
+    session_id: str = Form(
+        ...,
+        min_length=1,
+        max_length=128,
+        description="Dashboard call session id (hashed before storage).",
+    ),
+    district: str = Form("", max_length=100, description="Farmer's district."),
+    sector: str = Form("", max_length=100, description="Farmer's sector."),
+    action: Literal["start", "turn"] = Form(
+        "turn", description="`start` greets; `turn` transcribes one recording."
+    ),
+    audio: UploadFile | None = File(None, description="Recording for a `turn`."),
+) -> dict:
+    """Run one dashboard web-phone step with the shared ASR/TTS pipeline.
+
+    `start` returns the Kinyarwanda greeting (plus one outbreak warning when
+    the farmer's sector or district has an active alert). `turn` transcribes
+    the uploaded recording, diagnoses it, stores a hashed report, checks for an
+    outbreak, and returns the reply text plus a short-lived audio URL.
+    """
+    if action == "start":
+        return web_call.start_call(
+            session_id=session_id,
+            district=district or None,
+            sector=sector or None,
+        )
+
+    if audio is None:
+        raise HTTPException(
+            status_code=400, detail="Audio is required for a call turn"
+        )
+
+    raw_audio = audio.file.read()
+    if not raw_audio:
+        raise HTTPException(status_code=400, detail="Empty audio upload")
+    if len(raw_audio) > MAX_AUDIO_BYTES:
+        raise HTTPException(
+            status_code=413,
+            detail=f"Audio file too large (maximum {MAX_AUDIO_BYTES // (1024 * 1024)} MB)",
+        )
+
+    return web_call.process_turn(
+        session_id=session_id,
+        district=district or None,
+        sector=sector or None,
+        audio=raw_audio,
+        filename=audio.filename,
+        content_type=audio.content_type,
+    )
 
 
 @app.post("/tts")

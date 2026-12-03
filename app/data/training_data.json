@@ -63,5 +63,39 @@
   {"text": "potato late blight after heavy rain", "pest_id": "potato_late_blight", "language": "en"},
   {"text": "potato leaves turning brown and dying", "pest_id": "potato_late_blight", "language": "en"},
   {"text": "tomato and potato leaves with water soaked spots", "pest_id": "potato_late_blight", "language": "en"},
-  {"text": "white mold on the underside of potato leaves", "pest_id": "potato_late_blight", "language": "en"}
+  {"text": "white mold on the underside of potato leaves", "pest_id": "potato_late_blight", "language": "en"},
+
+  {"text": "Hari udukoko turya amababi y'ibigori.", "pest_id": null, "category": "chewing_insect", "language": "rw"},
+  {"text": "Amababi y'ibishyimbo afite imyobo.", "pest_id": null, "category": "chewing_insect", "language": "rw"},
+  {"text": "Hari udukoko turya inyanya zanjye.", "pest_id": null, "category": "chewing_insect", "language": "rw"},
+  {"text": "Amababi y'ibihaza arimo kuribwa n'udukoko.", "pest_id": null, "category": "chewing_insect", "language": "rw"},
+
+  {"text": "Hari udukoko duto munsi y'amababi y'ibishyimbo.", "pest_id": null, "category": "sucking_insect", "language": "rw"},
+  {"text": "Imboga zanjye zifite udukoko duto kandi amababi acika.", "pest_id": null, "category": "sucking_insect", "language": "rw"},
+  {"text": "Amababi y'umuceri afite udukoko duto n'umutobe.", "pest_id": null, "category": "sucking_insect", "language": "rw"},
+
+  {"text": "Amababi y'ibirayi afite utubara tw'umukara n'ifu y'umweru.", "pest_id": null, "category": "fungal_disease", "language": "rw"},
+  {"text": "Inyanya zanjye zifite utubara tw'umweru ku mababi.", "pest_id": null, "category": "fungal_disease", "language": "rw"},
+  {"text": "Ibirayi byanjye byarwaye nyuma y'imvura nyinshi.", "pest_id": null, "category": "fungal_disease", "language": "rw"},
+
+  {"text": "Ibitoki byanjye birimo kubora kandi amababi ahinduka umuhondo.", "pest_id": null, "category": "bacterial_disease", "language": "rw"},
+  {"text": "Igiti cy'igitoki cyanjye kirimo gucika.", "pest_id": null, "category": "bacterial_disease", "language": "rw"},
+  {"text": "Ibitoki byanjye ntibyera neza.", "pest_id": null, "category": "bacterial_disease", "language": "rw"},
+
+  {"text": "Amababi y'imyumbati ahinduka umuhondo kandi agorama.", "pest_id": null, "category": "viral_disease", "language": "rw"},
+  {"text": "Imyumbati yanjye ifite indwara kandi ntikura neza.", "pest_id": null, "category": "viral_disease", "language": "rw"},
+  {"text": "Amababi y'imyumbati afite utubara.", "pest_id": null, "category": "viral_disease", "language": "rw"},
+
+  {"text": "Ubutaka bwo mu murima wanjye bwumye cyane.", "pest_id": null, "category": "nutrient_or_soil", "language": "rw"},
+  {"text": "Imyaka yanjye ntabwo ibona amazi ahagije.", "pest_id": null, "category": "nutrient_or_soil", "language": "rw"},
+  {"text": "Amababi y'ibigori ahinduka umuhondo nta dukoko biboneka.", "pest_id": null, "category": "nutrient_or_soil", "language": "rw"},
+
+  {"text": "Imvura nyinshi yangije imyaka yanjye.", "pest_id": null, "category": "water_or_weather", "language": "rw"},
+  {"text": "Izuba ryinshi ryatumye imyaka yanjye yumuka.", "pest_id": null, "category": "water_or_weather", "language": "rw"},
+  {"text": "Umuyaga mwinshi wangije imyaka yanjye.", "pest_id": null, "category": "water_or_weather", "language": "rw"},
+  {"text": "Umurima wanjye urimo amazi menshi.", "pest_id": null, "category": "water_or_weather", "language": "rw"},
+
+  {"text": "Mfite ikibazo gishya ku bihingwa byanjye.", "pest_id": null, "category": "unknown", "language": "rw"},
+  {"text": "Nabigenza nte kugira ngo nkize ibihingwa byanjye?", "pest_id": null, "category": "unknown", "language": "rw"},
+  {"text": "Mfasha kumenya indwara y'ibihingwa byanjye.", "pest_id": null, "category": "unknown", "language": "rw"}
 ]

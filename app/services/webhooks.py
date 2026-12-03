@@ -13,14 +13,11 @@ from dataclasses import dataclass
 
 from app.db import storage
 from app.i18n import rw
+from app.locations import DISTRICTS, SECTORS
 from app.ml import diagnosis
 from app.services import alerts as alert_service
 
 logger = logging.getLogger(__name__)
-
-# Demo location lists. "4" lets a farmer type a district/sector name instead.
-DISTRICTS = {"1": "Gasabo", "2": "Kicukiro", "3": "Nyarugenge"}
-SECTORS = {"1": "Kacyiru", "2": "Remera", "3": "Kimihurura"}
 
 # value -> (text sent to the existing diagnosis, short menu label)
 SYMPTOMS = {
@@ -89,11 +86,13 @@ def reset_session(key: str) -> SessionState:
 
 def clear_session(key: str) -> None:
     _sessions.pop(key, None)
+    diagnosis.clear_conversation_session(key)
 
 
 def clear_all_sessions() -> None:
     """Mainly useful for tests and for a clean demo restart."""
     _sessions.clear()
+    diagnosis.clear_all_conversation_sessions()
 
 
 def fit(prefix: str, body: str, limit: int = 182) -> str:
@@ -118,10 +117,13 @@ def process_report(
     district: str | None,
     reporter_hash: str | None,
     pest_id: str | None = None,
+    session_id: str | None = None,
 ) -> tuple[diagnosis.DiagnosisResult, dict | None]:
     """Run diagnosis, persist it with a hashed reporter, and check for an outbreak."""
     result = (
-        diagnosis.result_for_pest(pest_id) if pest_id else diagnosis.diagnose(text or "")
+        diagnosis.result_for_pest(pest_id)
+        if pest_id
+        else diagnosis.diagnose(text or "", session_id=session_id)
     )
 
     storage.save_diagnosis(

@@ -34,3 +34,13 @@ def test_health_reports_nvidia_status(monkeypatch):
     assert body["asr_backend"] == "nvidia"
     assert body["asr_fallback"] == "mock"
     assert body["nemo_available"] is True
+
+
+def test_health_reports_tts_fallback(monkeypatch):
+    monkeypatch.setattr(config, "TTS_BACKEND", "mms")
+    monkeypatch.setattr(config, "TTS_FALLBACK", "sunbird")
+
+    body = client.get("/health").json()
+
+    assert body["tts_backend"] == "mms"
+    assert body["tts_fallback"] == "sunbird"

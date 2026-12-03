@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "version": 2,
+    "created": "2026-12-03"
+  },
+  "entries": [
+    {
+      "id": "chemical_source_note",
+      "rw": "Umuti uvugwa mu gitabo cya RAB (Agenda Agricole). Baza umukozi w'ubuhinzi w'umurenge ibipimo n'iminsi yo gutegereza.",
+      "en": "This product is mentioned in the RAB Agenda Agricole. Ask the sector agronomist for the dose and the waiting days.",
+      "review_status": "draft"
+    },
+    {
+      "id": "crop_missing",
+      "rw": "Ni iki gihingwa?",
+      "en": "Which crop is affected?",
+      "review_status": "draft",
+      "purpose": "crop_missing"
+    },
+    {
+      "id": "symptom_follow_up",
+      "rw": "Ni ikihe gice cy'igihingwa cyerekana ikibazo: amababi, igiti, imizi, cyangwa imbuto?",
+      "en": "Which part of the plant shows the problem: leaves, stem, roots, or fruit?",
+      "review_status": "draft",
+      "purpose": "category_follow_up"
+    },
+    {
+      "id": "separate_fall_armyworm_maize_stalk_borer",
+      "rw": "Ese amababi afite imyenge, cyangwa hari ifu n'imyobo imbere mu giti?",
+      "en": "Are there holes in the leaves, or sawdust and tunnels inside the stem?",
+      "review_status": "draft",
+      "purpose": "separate",
+      "crop_rw": "ibigori",
+      "problems": [
+        "fall_armyworm",
+        "maize_stalk_borer"
+      ]
+    },
+    {
+      "id": "separate_cassava_mosaic_brown_streak",
+      "rw": "Ese amababi afite ibibara by'umuhondo n'icyatsi kandi akagoreka, cyangwa imizi irabora ifite imirongo y'umukara?",
+      "en": "Are the leaves yellow-green and twisted, or are the roots rotting with brown streaks?",
+      "review_status": "draft",
+      "purpose": "separate",
+      "crop_rw": "imyumbati",
+      "problems": [
+        "cassava_mosaic",
+        "cassava_brown_streak"
+      ]
+    },
+    {
+      "id": "separate_potato_late_blight_bacterial_wilt",
+      "rw": "Ese hari ibibara by'umukara ku mababi bifite ifu y'umweru, cyangwa ibihingwa byumye bifite umutobe wera uva mu giti cyaciwe?",
+      "en": "Are there dark water-soaked leaf spots with white mould, or wilted plants with white ooze from a cut stem?",
+      "review_status": "draft",
+      "purpose": "separate",
+      "crop_rw": "ibirayi",
+      "problems": [
+        "potato_late_blight",
+        "potato_bacterial_wilt"
+      ]
+    },
+    {
+      "id": "separate_banana_xanthomonas_fusarium",
+      "rw": "Ese hari umutobe w'umweru cyangwa w'umuhondo uva mu giti giciwe, cyangwa amababi ashaje arahinduka umuhondo agasatura hasi?",
+      "en": "Is there yellow-white ooze when the stem is cut, or do older leaves turn yellow and split at the base?",
+      "review_status": "draft",
+      "purpose": "separate",
+      "crop_rw": "urutoki",
+      "problems": [
+        "banana_xanthomonas_wilt",
+        "banana_fusarium_wilt"
+      ]
+    },
+    {
+      "id": "close_pair_generic",
+      "rw": "Ni iki muri ibi ubona: {first} cyangwa {second}?",
+      "en": "Which of these do you see: {first} or {second}?",
+      "review_status": "draft",
+      "purpose": "separate"
+    }
+  ]
+}

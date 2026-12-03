@@ -1,0 +1,21 @@
+# Optional Kinya Flex TTS backend (C4IR Rwanda / KiNLP, CC-BY-4.0).
+# Install into the project venv only:
+#   .\.venv\Scripts\python.exe -m pip install -r requirements-kinyaflex.txt
+#
+# CPU wheels are used because this demo machine has no NVIDIA GPU.
+# The app still supports KINYAFLEX_DEVICE=auto (CUDA when available, else CPU);
+# install the matching CUDA torch/torchaudio wheels on a GPU machine instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.7.1+cpu
+torchaudio==2.7.1+cpu
+
+# DeepKIN-AgAI runtime imports (inference path).
+huggingface_hub>=0.24,<1.0
+librosa>=0.10,<1.0
+typed-argument-parser>=1.10,<2.0
+Cython>=3.0
+
+# DeepKIN-AgAI itself. monotonic_align is only used for training, not
+# FlexKinyaTTS.infer(), so it is intentionally not installed here.
+deepkin @ git+https://github.com/c4ir-rw/ac-ai-models.git@main#subdirectory=DeepKIN-AgAI

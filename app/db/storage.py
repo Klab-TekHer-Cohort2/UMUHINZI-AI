@@ -198,6 +198,56 @@ def save_registration(
         return int(cursor.lastrowid)
 
 
+def get_caller_location(phone_hash: str | None) -> tuple[str | None, str | None]:
+    if not phone_hash:
+        return None, None
+    with get_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT district, sector FROM registrations
+            WHERE phone_hash = ?
+            ORDER BY id DESC LIMIT 1
+            """,
+            (phone_hash,),
+        ).fetchone()
+        if row and (row["district"] or row["sector"]):
+            return row["district"], row["sector"]
+
+        row = conn.execute(
+            """
+            SELECT district, sector FROM diagnoses
+            WHERE reporter_hash = ? AND (district IS NOT NULL OR sector IS NOT NULL)
+            ORDER BY id DESC LIMIT 1
+            """,
+            (phone_hash,),
+        ).fetchone()
+        if row and (row["district"] or row["sector"]):
+            return row["district"], row["sector"]
+    return None, None
+
+
+def save_caller_location(
+    phone_hash: str | None, district: str | None, sector: str | None
+) -> None:
+    if not phone_hash or (not district and not sector):
+        return
+    with get_connection() as conn:
+        conn.execute(
+            """
+            INSERT INTO registrations (role, name, phone_hash, sector, district, created_at)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (
+                "farmer",
+                "Anonymous",
+                phone_hash,
+                sector or "Unknown",
+                district or "Unknown",
+                utc_now(),
+            ),
+        )
+
+
 def save_alert(
     pest_id: str,
     sector: str,

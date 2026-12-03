@@ -10,7 +10,9 @@ Sunbird token: speech recognition and speech synthesis happen on the backend.
 
 from __future__ import annotations
 
+import hashlib
 import os
+import uuid
 
 import requests
 import streamlit as st
@@ -59,6 +61,14 @@ def check_backend(api_url: str) -> None:
             "TTS_BACKEND=sunbird but SUNBIRD_API_TOKEN is empty in `.env`. "
             "No audio player will be shown."
         )
+    if health.get("tts_backend") == "kinyaflex" and not health.get(
+        "kinyaflex_available"
+    ):
+        st.warning(
+            "TTS_BACKEND=kinyaflex but requirements-kinyaflex.txt is not "
+            "installed in the backend venv. Requests will fall back to "
+            "TTS_FALLBACK, then mock."
+        )
 
 
 @st.cache_data(show_spinner=False)
@@ -90,14 +100,18 @@ def show_result(api_url: str, payload: dict) -> None:
     diagnosis = payload.get("diagnosis")
     if diagnosis:
         st.subheader("Diagnosis")
-        col1, col2 = st.columns(2)
-        col1.metric("Pest (Kinyarwanda)", diagnosis.get("name_rw") or "-")
-        col2.metric(
+        col1, col2, col3 = st.columns(3)
+        col1.metric("Category", diagnosis.get("category_rw") or "-")
+        col2.metric("Pest (Kinyarwanda)", diagnosis.get("name_rw") or "-")
+        col3.metric(
             "Confidence",
             f"{float(diagnosis.get('confidence', 0)):.0%}",
         )
         st.write(
-            f"**English:** {diagnosis.get('name_en') or '-'}  \n"
+            f"**Category (English):** {diagnosis.get('category_en') or '-'}  \n"
+            f"**Category confidence:** "
+            f"{float(diagnosis.get('category_confidence', 0)):.0%}  \n"
+            f"**Pest (English):** {diagnosis.get('name_en') or '-'}  \n"
             f"**Method:** {diagnosis.get('method') or '-'}"
         )
 
@@ -138,6 +152,239 @@ def post_audio(api_url: str, uploaded) -> dict:
     return response.json()
 
 
+def post_web_call(
+    api_url: str,
+    *,
+    session_id: str,
+    district: str,
+    sector: str,
+    action: str,
+    uploaded=None,
+) -> dict:
+    """Send one Call-tab step to the backend `/web-call/turn` endpoint."""
+    data = {
+        "session_id": session_id,
+        "district": district,
+        "sector": sector,
+        "action": action,
+    }
+    files = None
+    if uploaded is not None:
+        audio_bytes = uploaded.getvalue()
+        filename = getattr(uploaded, "name", None) or "recording.wav"
+        content_type = getattr(uploaded, "type", None) or "audio/wav"
+        files = {"audio": (filename, audio_bytes, content_type)}
+
+    response = requests.post(
+        f"{api_url}/web-call/turn",
+        data=data,
+        files=files,
+        timeout=120,
+    )
+    response.raise_for_status()
+    return response.json()
+
+
+def fetch_call_audio(
+    api_url: str, audio_url: str | None
+) -> tuple[bytes, str] | None:
+    """Download the short-lived TTS playback URL returned by the backend."""
+    if not audio_url:
+        return None
+    try:
+        response = requests.get(f"{api_url}{audio_url}", timeout=30)
+        response.raise_for_status()
+    except requests.RequestException:
+        return None
+
+    content_type = (
+        response.headers.get("Content-Type", "").split(";")[0].strip()
+        or "audio/wav"
+    )
+    return response.content, content_type
+
+
+def render_call_tab(api_url: str) -> None:
+    """Web phone UI: location, start call, press-and-speak, chat history."""
+    st.subheader("Web phone")
+    try:
+        health = requests.get(f"{api_url}/health", timeout=5).json()
+    except (requests.RequestException, ValueError):
+        st.info("Start the FastAPI backend to use the web phone.")
+        return
+
+    st.caption(
+        f"ASR backend: `{health.get('asr_backend', 'unknown')}` · "
+        f"TTS backend: `{health.get('tts_backend', 'unknown')}`"
+    )
+
+    try:
+        locations_response = requests.get(
+            f"{api_url}/web-call/locations", timeout=5
+        )
+        locations_response.raise_for_status()
+        locations = locations_response.json()
+    except (requests.RequestException, ValueError):
+        st.info("Start the FastAPI backend to load districts and sectors.")
+        return
+
+    districts = locations.get("districts") or []
+    sectors = locations.get("sectors") or []
+    if not districts or not sectors:
+        st.warning("No demo locations are configured on the backend.")
+        return
+
+    if "web_call_history" not in st.session_state:
+        st.session_state.web_call_history = []
+    if "web_call_active" not in st.session_state:
+        st.session_state.web_call_active = False
+    if "web_call_session_id" not in st.session_state:
+        st.session_state.web_call_session_id = uuid.uuid4().hex
+    if "web_call_last_recording" not in st.session_state:
+        st.session_state.web_call_last_recording = None
+    if "web_call_autoplay_id" not in st.session_state:
+        st.session_state.web_call_autoplay_id = None
+    if "web_call_next_id" not in st.session_state:
+        st.session_state.web_call_next_id = 1
+
+    def next_entry_id() -> int:
+        entry_id = st.session_state.web_call_next_id
+        st.session_state.web_call_next_id += 1
+        return entry_id
+
+    def add_assistant(result: dict) -> None:
+        entry_id = next_entry_id()
+        warning = result.get("outbreak_warning") or {}
+        st.session_state.web_call_history.append(
+            {
+                "id": entry_id,
+                "role": "assistant",
+                "content": result.get("reply_rw") or "(no reply)",
+                "warning": warning.get("message_rw"),
+                "audio": fetch_call_audio(api_url, result.get("audio_url")),
+            }
+        )
+        st.session_state.web_call_autoplay_id = entry_id
+
+    location_col, sector_col = st.columns(2)
+    district = location_col.selectbox(
+        "District (where the farmer is)",
+        districts,
+        key="web_call_district",
+    )
+    sector = sector_col.selectbox(
+        "Sector",
+        sectors,
+        key="web_call_sector",
+    )
+
+    start_col, new_col = st.columns(2)
+    with start_col:
+        start_clicked = st.button(
+            "Start call",
+            type="primary",
+            disabled=st.session_state.web_call_active,
+        )
+    with new_col:
+        new_clicked = st.button(
+            "New call",
+            disabled=not st.session_state.web_call_active,
+        )
+
+    if new_clicked:
+        st.session_state.web_call_active = False
+        st.session_state.web_call_history = []
+        st.session_state.web_call_session_id = uuid.uuid4().hex
+        st.session_state.web_call_last_recording = None
+        st.session_state.web_call_autoplay_id = None
+        st.rerun()
+
+    if start_clicked:
+        session_id = uuid.uuid4().hex
+        with st.spinner("Starting the call..."):
+            try:
+                result = post_web_call(
+                    api_url,
+                    session_id=session_id,
+                    district=district,
+                    sector=sector,
+                    action="start",
+                )
+            except requests.RequestException as exc:
+                st.error(f"Backend request failed: {exc}")
+            except ValueError:
+                st.error("The backend returned an invalid response.")
+            else:
+                st.session_state.web_call_session_id = session_id
+                st.session_state.web_call_history = []
+                st.session_state.web_call_last_recording = None
+                st.session_state.web_call_active = True
+                add_assistant(result)
+
+    if st.session_state.web_call_active:
+        try:
+            recorded_audio = st.audio_input(
+                "Press and speak",
+                key=f"web_call_recorder_{st.session_state.web_call_session_id}",
+            )
+        except AttributeError:
+            recorded_audio = None
+            st.info("Press-and-speak needs Streamlit 1.38 or newer.")
+        st.caption("Record the symptom; the reply plays automatically.")
+        if recorded_audio is not None:
+            audio_bytes = recorded_audio.getvalue()
+            digest = hashlib.sha256(audio_bytes).hexdigest()
+            if digest != st.session_state.web_call_last_recording:
+                st.session_state.web_call_last_recording = digest
+                with st.spinner("Listening and diagnosing..."):
+                    try:
+                        result = post_web_call(
+                            api_url,
+                            session_id=st.session_state.web_call_session_id,
+                            district=district,
+                            sector=sector,
+                            action="turn",
+                            uploaded=recorded_audio,
+                        )
+                    except requests.RequestException as exc:
+                        st.error(f"Backend request failed: {exc}")
+                    except ValueError:
+                        st.error("The backend returned an invalid response.")
+                    else:
+                        transcription = result.get("transcription") or ""
+                        st.session_state.web_call_history.append(
+                            {
+                                "id": next_entry_id(),
+                                "role": "user",
+                                "content": transcription
+                                or "(no speech recognised)",
+                                "warning": None,
+                                "audio": None,
+                            }
+                        )
+                        add_assistant(result)
+
+    st.subheader("Call transcript")
+    if not st.session_state.web_call_history:
+        st.caption("Press Start call and speak to begin.")
+    for entry in st.session_state.web_call_history:
+        with st.chat_message(entry["role"]):
+            st.write(entry["content"])
+            if entry.get("warning"):
+                st.warning(entry["warning"])
+            if entry.get("audio") is not None:
+                audio_bytes, content_type = entry["audio"]
+                st.audio(
+                    audio_bytes,
+                    format=content_type,
+                    autoplay=(
+                        entry["id"] == st.session_state.web_call_autoplay_id
+                    ),
+                )
+
+    st.session_state.web_call_autoplay_id = None
+
+
 with st.sidebar:
     st.header("Backend")
     api_url = st.text_input("FastAPI URL", value=DEFAULT_API_URL).rstrip("/")
@@ -153,7 +400,12 @@ with st.sidebar:
         "The Sunbird token stays on the backend (`SUNBIRD_API_TOKEN` in `.env`)."
     )
 
-audio_tab, text_tab = st.tabs(["Audio / microphone", "Text demo"])
+call_tab, audio_tab, text_tab = st.tabs(
+    ["Call", "Audio / microphone", "Text demo"]
+)
+
+with call_tab:
+    render_call_tab(api_url)
 
 with audio_tab:
     st.subheader("Upload a recording")
@@ -295,3 +547,7 @@ else:
             use_container_width=True,
             hide_index=True,
         )
+
+st.caption(
+    "Voice: Kinya Flex TTS by C4IR Rwanda and KiNLP, CC-BY-4.0."
+)

@@ -1,0 +1,565 @@
+{
+  "_meta": {
+    "source": "docs/sources/agenda_agricole_2023_p109-217.txt",
+    "source_mtime": 1796292433.9049823,
+    "lexicon_mtime": 1796294281.366011,
+    "section_count": 49
+  },
+  "sections": [
+    {
+      "id": "maize_lethal_necrosis",
+      "type": "disease",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Cyumya",
+      "name_en": "Maize Lethal Necrosis (MLN)",
+      "rw_alternatives": [
+        "Kirabiranya y'ibigori"
+      ],
+      "source_pages": "109-110",
+      "text": "A.  Cyumya y’ibigori cyangwa Kirabiranya y’ibigori (Maize Lethal Necrosis)\nIndwara ya Cyumya y’ ibigori iterwa n’uruhurirane rwa virusi ebyiri, ariko iyi ingenzi\nni Maize chlorotic mottle virus (MCMV). Iyi virusi iyo ihuye nimwe muri izi zikurikira:\nSugarcane mosaic virus (SCMV), Wheat Streak Mosaic Virus (WSMV) cyangwa Maize\nDwarf Mosaic Virus (MDM V) nibyo bitera indwara ya Cyumya y’ibigori. Kirabiranya\ny’ikigori igira ubukana bwinshi kurusha izindi ndwara zose z’ibigori kandi igabanya\numusaruro kugeza ku gipimo cy’100% iyo itarwanyijwe.\nIbimenyetso biranga indwara ya Kirabiranya\n•  Amababi y’ikigoricyafashwe ahindukaumuhondo, akuma ahereye kumpande\nz’ikibabi, kuma bigana imbere cyangwa akuma ahereye ku mwumba.\n•  Umuheko w’ikigori cyafashwe n’uburwayi ugaragara nk’aho ikigori cyeze,\nnyamara iyo uwuvanyeho ibishishwa usanga impeke zikiri mbisi, hanyuma\naho kwera zikabora.\n•  Umuheko ugaragara nk’aho harimo impeke,  ariko uvanyeho ibishishwa\nugusanga nta mpeke zirimo cyangwa ari nke cyane.\nUburyo bwo kuyirinda no kuyirwanya\n•  Guhinga imbuto ifite icyemezo cy’ubuziranenge;\n•  Gusimburanya  ibigori  n’ibindi  bihingwa  bitari  ibinyampeke     nk’ibirayi,\nibishyimbo, bituma iyo virusi igabanuka mu murima,\n•  Guhingira igihe no guterera rimwe (syncronized planting) bitryo ntikomeze\nkubaho ibigori mu murima igihe cyose;\n•  Kurandura no kuvana mu murima   ibigori bigaragaza ibimenyetso maze\nbigatabwa mu cyobo kirekire gifite byibuze metero imwe y’ubujyakuzimu,\n•  Kwirinda gutwara ibigori cyangwa ibikomoka ku bigori byasaruwe mu murima\nwagaragaje uburwayi ubivana mu gace kamwe ubijyana mu kandi haba mu\ngihugu cyangwa hanze yacyo."
+    },
+    {
+      "id": "maize_streak_virus",
+      "type": "disease",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Ingenge z'amabara",
+      "name_en": "Maize Streak Virus (MSV)",
+      "rw_alternatives": [],
+      "source_pages": "110-111",
+      "text": "B.  Ingenge z’amabara (Maize streak virus)\nIndwara y’ingenge z’amabara cyangwa indwara y’imirongo (Maize Streak Virus\ndisease) n’indwara yo mu bwoko bw’amavirusi ikwirakwizwa n’agakoko kitwa\nCicadulina mbila  (Naude).  Ikigori cyafashwe kirangwa n’imirongo y’amabara\nyegeranye kandi iteganye igenda ikurikira imigongo mito y’ikibabi. Ibyo bimenyetso\nkandi bitangirirra ku biba byo hejuru bikagenda bimanuka ku bibabi byo hasi.\nUburyo bwo kuyirinda\n•  Gukoresha amoko y’imbuto y’ibigori azafatwa n’iyo ndwara;\n•  Kurandura no gukura mu mirima ibigori byafashwe n’ubwo burwayi."
+    },
+    {
+      "id": "maize_northern_leaf_blight",
+      "type": "disease",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Kubabuka kw'amababi",
+      "name_en": "Northern Leaf Blight (Turcicum)",
+      "rw_alternatives": [],
+      "source_pages": "111",
+      "text": "C.  Kubabuka kw’amababi (Turcicum Leaf Blight or Northern Leaf Blight)\nIndwara yo kubabuka kw’amabi iterwa n’agahumyo kitwa Exserohilum turcicum\n[(Pass.) K.J. Leonard & Suggs]. Iyo igitangira irangwa n’utudomo tuza ku mababi\nhanyuma tukagenda dukura  tugafata  igice kinini  k’ikibabi. Icyo gice cyafashwe\nkikagaragara gisa nk’aho cyababutse. Amababi yo hasi  niyo abanza  gufatwa\nhanyuma ibimenyetso by’uburwayi bikagenda birushaho kugaragara uko ikigori\ngikura. Kurwanya kubabuka kw’amabibi ni ugukoresha imbuto zidafatwa n’iyo\nndwara."
+    },
+    {
+      "id": "maize_stalk_rot",
+      "type": "disease",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Kubora k'uruti rw'ikigori",
+      "name_en": "Maize stalk rot",
+      "rw_alternatives": [],
+      "source_pages": "111-112",
+      "text": "D.  Kubora k’uruti rw’ikigori (Stalk rot)\nIndwara yokubora k’urutirw’ikigori irimu bwokobubiri: Diplodiastalk rotna Fusarium\nstalk rot. Diplodia stalk rot iterwa n’agahumyo kitwa Stenocarpella maydis (Berk.)\nB. Sutton, naho Fusarium stalk rot iterwa n’agahumyo kitwa Fusarium verticilliodes\nJ.  Sheld. Indwara yo kubora rw’uruti rw’ikigori itangira amababi ahindura ibara\nagahinduka umuhondo werurutse iyo ari fusarium stalk rot cyangwe agasa n’igijuju\niyo ari diplodia ear rot. Hanyumaububore bugatangira ku ngingo z’ikigori, bukagenda\nbikwira hagati y’ingingo zikurikiranye kuburyo uruti rw’ikigori nta mbaraga riba rufite,\nakantu gato kagikoze ho ikigori gihita kigwa. Kwirinda iyi ndwara ni ugusimburanya\nibigori n’ibindi bihingwa nk’ibinyamisogwe n’ibinyabijuma no gukura ibisigazwa\nby’ibigori mu murima igihe umaze gusarura."
+    },
+    {
+      "id": "maize_ear_rot",
+      "type": "disease",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Kubora kw'amahundo",
+      "name_en": "Maize ear rot",
+      "rw_alternatives": [],
+      "source_pages": "112",
+      "text": "E.  Kubora kw’amahundo y’ibigori (maize ear rot)\nIndwara zo kubora kw’amahundo y’ibigori ziri ubwoko bwinshi ariko iz’ingenzi ni\n“diplodia ear rot” iterwa n’agahumyo kitwa Stenocarpella maydis (Berk.) B. Sutton,\n“fusarium ear rot” iterwa n’agahumyo kitwa Fusarium verticilliodes J. Sheld naho\n“gibberella ear rot” iterwa n’agahumyo kitwa Gibberella zeae, (Schweinitz) Petch.\nUbwoko bwa “diplodia ear rot” bugaragazwa n’uruhumbu rusa n’ikijuju cyangwa\nigihogo hagati y’impeke no ku mpeke ku gice cy’ihundo cyane cyane igice cyo ku\nndiba n’igice cyo hagati. Ubwoko bwa “fusarium ear rot” bugaragazwa n’uruhumbu\nrusa n’igihogo cyangwe se rwerurutse ruri ku mpeke ziri hirya no hino kw’ihundo,\ncyangwe ku mpeke ziri hamwe mu gace k’ihundo. Ubwo bwoko kand bushobora\nno kugarazwa n’uturongo tw’uruhumbu tw’umweru turi ku mpeke.  Ubwoko bwa\n“gibberella ear  rot” bugaragazwa n’uruhumbu rusa n’igaju cyangwe n’umutuku\nwerurutse rutangirira ku mutwe w’ihundo rukamanuka rukya kagati. Indwara yo\nkubora kw’amahundo y’ibigori irwanywa mu gusimburanya ibigori n’ibindi bihingwa\nnk’ibinyamisogwe n’ibinyabijumba, gukura mu murima amahundo arwaye, gusarura\nhakiri kare ibigori bimaze kwera no kumisha neza amahundo n’impeke."
+    },
+    {
+      "id": "maize_striga",
+      "type": "pest",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Bariyentaraza",
+      "name_en": "Striga (witchweed)",
+      "rw_alternatives": [
+        "Kurisuka"
+      ],
+      "source_pages": "113",
+      "text": "F.   Bariyentaraza cyangwe Kurisuka (Striga spp)\nBireyentaraza cyangwe Kurisuka ni icyatsi gitagira imizi kisunga imizi y’igihingwa\ncyane cyane ibinyampeke nk’ibigori n’amaska. Mu Rwanda haboneka ubwoko bubiri\nbwa Bariyentaraza aribwo Srigahermonthica(Del.) Benthna S. asiatica(L.) Kuntze. S.\nHermonthica igararagara mu Turere twa Nyagatare, Gatsibo, Kayonza na Ngoma, no\nmu Mayaga. S. asiatica igagara mu Karere ka Bugesera naho zombi zikagagaragara\nmu Karere ka Kirehe. S. hermothica ifite ururabo rusa n’igaju (pink) naho S. asiatica\nifite ururabo rutukara (red). Bariyentaraza iboneka ku bigori no ku masaka. Striga,\nitwara imyunyu ngugu n’imirasire y’izuba yari gukoreshwa n’igihingwa ku buryo\nusanga ari yakuze yonyine.\nUburyo bwo kuyirwanya:\n1.   Kurandura Bariyentaraza itarazana ururabo, cyangwe ururabo rutangiye\nkuza, ariko imbuto zitarazamu rurabokuko imbuto zayo zishoborakumara\nimyaka makumyabiri bigitegereje igihingwa;\n2.  Gusimburanya ibinyampeke n’ibinyamisogwe cyangwe ibinyabijumba;\n3.   Gukoresheje ifumbire mborera ndetse n’ifumbire mvaruganda;\n4.   Kwirinda kunyuza amatungo mu murima wagaragayemo Bariyentaraza\nkuko ashobora kuyijyana mu yindi mirima."
+    },
+    {
+      "id": "maize_stalk_borer",
+      "type": "pest",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Nkongwa",
+      "name_en": "African maize stalk borer",
+      "rw_alternatives": [],
+      "source_pages": "113-114",
+      "text": "G.  Nkongwa [African maize stalk bor or Busseola fusca (Fuller)]\nNkongwa [African maize stalk borer or Busseola fusca (Fuller)] ni icyonnyi kari mu\nbwoko bw’ibinyugunyugu, ariko igishorobwa (larvae) cyayo ni cyo cyangiza ibihingwa.\nIgishorobwa gitobagura amababi nyuma kakinjira mu rutirw’ikigori, hakagaragara ifu\ncyaciye imyenge. Kinjira mu ruti rw’ikigori, kigagenda kirya iby’imbere mu ruti, kand\nkigaca mo umuhora. Iyo usatuye uruti rw’ikigori cyafashwe, usangamo igishorobwa\nkimeze nk’urunyo. Uruti rw’ibigori byafashwe nta mbaraga biba bigifite ku buryo\nbishobora kuvunika no kugushwa n’umuyaga.\nUburyo bwo kurwanya nkongwa\n•  Gusimburanya ibigori n’ibinyamisogwe cyangwa n’ibinyabijumba bigabanya\nikwirakwira rya nkongwa;\n•  Gufumbira ubutaka hakoreshejwe ifumbire y’imborera\n•  Kugenzura umurima bihoraho bifasha kurwanya ikibazo hakiri kare.\n•  Kuvanga ibigorin’urubingo cyangwadesimodiyumu murwegomrwo gukumira\nnkogwa\n•  Isuku  y’umurima:  Gutaba  ikigorigori  nyuma  yo  gusarura  cyangwa\nbikagaburirwa amatungo\n• Mu gihe  ibigori byafashwe birenze 10%, ushobora kurwanya nkongwa\nukoresheje imiti nka lambdacyhalothrin, cypermethrin+profenofos (roket) ku\nrugero rwa15ml/ litiro 15 z’amazi."
+    },
+    {
+      "id": "fall_armyworm",
+      "type": "pest",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Nkongwa idasanzwe",
+      "name_en": "Fall armyworm",
+      "rw_alternatives": [],
+      "source_pages": "114-115",
+      "text": "H.  Nkongwa idasanzwe (fall armyworm)\nNkongwa idasanzwe [Fall Armyworm Spodoptera frugiperda (J.E. Smith)] ni icyonnyi\nkitari gisanzwe mu Rwanda, cyaje mu mwaka 2017, kiri mu bwoko bw’inyugunyugu.\nIgishorobwa cyacyo ni cyo cyangiza ibihingwa cyane cyane ibigori.\nNkongwa idasanzweirangwa n’ibibikurikira: kumutwe hagaragara ishushoy’inyuguti\nya “Y”,utwoya twiraburatugaragara kumubiri wayo,umurongomugari ubengeranauri\nku mugongouvuye kumutwe ugana inyuma ukikijwe n’uturongo twirabura kumpande\nzawo n’ibidomo bine bikoze ishusho ya “mpandenye ndinganire” ahagana inyuma.\nNkongwa itangira yangizaamababi akiri matoiharura nyuma ikajya mu mwumba. Iyo\nikuze ica imyenge ku mababi igakata n’umwumba, ari nako igenda isiga umwanda\nwayo ku mababi umeze nk’ifu itose. Iyo umwumba wariwe cyane byangiza imikurire\ny’igihingwa n’umusaruro ukagabanuka.\nUburyo bwo kurwanya nkongwa idasanzwe\n•  Guhinga ugeza isuka hasi ugamije kugaragaza, kuvanamo cyangwa gutaba\nnkongwa\n•  n’ibikonoshwa byayo;\n•  Kongerera ibihingwa ubudahangarwa hakoreshwa ifumbire y’imborera iboze\nneza n’imvaruganda ku bipimo nyabyo hamwe no kuhira;\n•  Gusimburanya mu murima ibinyampeke n’ibinyamisogwe nk’ibishyimbo na\nsoya cyangwa n’ibinyabijumba nk’ibirayi n’ibijumba;\n•  Gutoragura ibishorobwa bya nkongwa idasanzwe mumurima no kubyica;\n•  Gukoresha umuti wica udukoko utera cyane cyane mu mwumba nka:\no   Cypermethrin 4%+profenofos 40% (roket,target, cypro,jaket) ku rugero\nrwa 1-2 ml z’umuti muri 1l z’amazi,\no   Lambda-Cyhalothrin 50g/l, ku rugero rwa 1-2 ml z’umuti muri 1l\nz’amazi;\no   Pyrethrum 5% EWC, ku rugero rwa 8ml muri 1l y’amazi.\no   Acetamiprid 20g/l + Lambda-Cyhalothrin 16g/l, 4-6ml muri 1l y’amazi."
+    },
+    {
+      "id": "maize_weevil",
+      "type": "pest",
+      "crop_rw": "ibigori",
+      "crop_en": "maize (stored)",
+      "name_rw": "Imungu",
+      "name_en": "Maize weevil",
+      "rw_alternatives": [],
+      "source_pages": "116-118",
+      "text": "I.   Imungu (maize weevil)\nImungu [maize weevil, Sitophilus zeamais (Motschulsky)] ni agasimba kangiriza\nibigori mu bigega no mu bubiko. Imungu ikuze ifite uburebure buri hagati ya cm\n3 na cm 3,5 kandi isa n’umukara cyangwe se igihogo kijimye. Ku gice cy’igituza\n(thorax) cyayo hagara utuntu tumeze nk’udutobore. Utwo tuntu tumeze nk’udutobora\ntugaragara kandi dutonze umurongo ku dusanduka tubika abababa (elytra) kandi\ndutwikiriye igihimba k’inyuma (adomen). Utwo dusanduka tubika amababa dufite\nutudomo tw’umutuku wijimye cyangwe oranje yijimye. Imungu kandi ifite umunwa\nmuremure usongoye, n’amahembe atereye ku ntugu. Amhembe  afite  ingingo\numunani. Igishorobwa cy’imungu gisa n’umweru kandi nta maguru gifite. Imungu\nn’icukura imyobo mu mpeke ikinjiramo, ikarya iby’imbere byose, igisiga gusa agahu\nk’inyuma rimwe na rimwe kariho ifu yera y’uwanda wayo. Iyo uyize impeke mu maze,\nimpeke zose zireremba ziba zariwe n’imungu.\nUburyo bwo kurwanya imungu\n•   Gusarura ibigori bamaze kwera, ntibitinde mu murima, koku ishobora\nkutangira kwangiza umusaruro;\n•   Kumisha neza   ibigori umaze kubisarura, byaba nagomba waramaze\nugasubira ukambumisha kuburyo ugera ku buhehere mu mpekeburi hagati\nya 12 % na 14 %;\n•   Guhuunika umusaruroahantu habugenewe,hafite isuku, ntampeke z’ibigori\nzindi cyangwe se impeke z’ibindi bihingwa zihari, nta mukungu, umusenyi\nn’ibindi byose bishobora gutea umwanda\n•   Gukoresha imiti yica imingu n’ibishorobwa byayo ukurikiza amabwiriza\nyose aba ari kumwe n’umuti wahisemo.\n•   Imwe mu muti wakoresha yemewe mu Rwanda ni iyi:\no   Malathion 2% w/w, Dust\no   Malathion 2.0% w/w + Permethrin 0.3% w/w\no   Profenofos, 40%EC; 50%EC\no    Pyrethrins, 75%w/w EC\no   Pyrimiphos-Methyl 400g/l + 75g/l Permethrin, EC\no   Pyrimiphos-methyl, 2 % PP Dust\no   Aluminium phosphide (PH3), 56%, 57% pills, tablets and plates for\nfumigation"
+    },
+    {
+      "id": "angoumois_grain_moth",
+      "type": "pest",
+      "crop_rw": "ibigori",
+      "crop_en": "maize (stored)",
+      "name_rw": "Kanyugunyugu",
+      "name_en": "Angoumois grain moth",
+      "rw_alternatives": [],
+      "source_pages": "116-118",
+      "text": "J.  Kanyugunyugu (Angoumois grain moth)\nKanyugunyugu (Angoumois grain moth, Sitotroga cerealella Olivier) ni agasimba\nkari mu bwoko bw’ibinyugunyugu kagiriza ibigori mu bigega no mu mu biko.\nAkanyugunyu ka “Angoumois grain month” ni gato cyane kareshya na mm 5 kugeza\nkugeza kuri mm 7, ariko gapimwe amababa arambuye kageza kuri mm 20. Umutwe\n(head) n’igituza (thorax) n’amahembe (antennae) ameze nk’urushinge asa n’igihogo\ncyijya kweruruka. Amababa y’imbere ni maremare, asa n’igohogo cyijya kweruruka\ncyangwe n’umuhondo wijimye kandi  afite utudomo tujya  kwirabura. Igihimba\ncy’inyuma (abdomen) gisa n’igihogo. Amajyi ariburungushuye, asa n’umweru iyo\nikinyugunyugu kikiyatera agahita ahindura ibara agasa n’umutuku. Igishorobwa\n(larvea) cyayo gikurira mu ruheke rumwe, gisa n’umuhondo werurutse, umutwe\nwacyo usa n’umutuku werurutse kandi umuze nkaho winjiye mu mubiri.\nIgishorobwa cya “Angoumois  grain moth” nicyo cyagiza impeke cyane kuko\nikinyugunyugu gitera amgi mu twnge duto kiba cyaciye ku buri ruheke. Igi rimwe\nkuri ruheke rikavamo igishorobwa kimwe. Uko gikura karya iby’imbere byose biri\nmu ruheke. Imbere y’uko kiva mo igikoneshwa kigaca akobo gato gasohoka hanze\nhanyuma kigahitakiba igikonoshwa. Igikonoshwa kirakuranko muminsi 10 hanyuma\nkikavamo ikinyugunyugu. Icyo kinyugunyugu kigahita gisoka giciye mur ka kabo\ngaciwe n’igishorobwa imbere y’uko kiba igikonoshwa. Impeke zariwe n’igishorobwa\nziba zifite umwuka unuka.\nUburyo bwo kurwanya Kanyugunyugu\n•   Kumisha neza  ibigori umaze kubisarura kuburyo ugera ku buhehere mu\nmpeke buri hagati ya 12 % na 14 %;\n•   Guhunika umusaruro ahantu habugenewe, hafite isuku, nta mpeke z’ibigori\nzindi cyangwe se impeke z’ibindi bihingwa zihari, nta mukungu, umusenyi\nn’ibindi byose bishobora gutea umwanda;\n•   Gukuraho ibyatsi byaba biri hafi y’ubuhunikiro;\n•    Buri cyumweru kugeza ku byumweru bibiri, gusura ubuhunikiro, ukareba\nniba na twenge turi ku mpeke;\n•   Gukoresha  imiti  yica udusimba two mu  buhunikiro  kandi  ukurikiza\namabwiriza yose aba ari kumwe n’umuti wahisemo.\n•   Imwe mu muti wakoresha yemewe mu Rwanda ni iyi:\no   Malathion 2% w/w, Dust\no   Malathion 2.0% w/w + Permethrin 0.3% w/w\no   Profenofos, 40%EC; 50%EC\no    Pyrethrins, 75%w/w EC\no   Pyrimiphos-Methyl 400g/l + 75g/l Permethrin, EC\no   Pyrimiphos-methyl, 2 % PP Dust\no   Aluminium phosphide (PH3), 56%, 57% pills, tablets and plates for\nfumigation\n13.  Gusarura\nA.  Kwera kw’ibigori\nIbigori bigeze igihe cyo gusarurwa birangwa n’ibi bikurikira:\no   Biba bimaze hagati y’amezi 4 na 7 bitewe n’ubutumburuke\no   Ibishishwa byabyo bihindura ibara bigasa na kaki\no  Amahundo y’ibigori atangira gucurama\no   Impeke ziba zikomeye zidashobora gupfumurwa n’urwara kandi zuzuye ifu"
+    },
+    {
+      "id": "wheat_yellow_rust",
+      "type": "disease",
+      "crop_rw": "ingano",
+      "crop_en": "wheat",
+      "name_rw": "Umugese w'umuhondo",
+      "name_en": "Yellow (stripe) rust",
+      "rw_alternatives": [],
+      "source_pages": "125-126",
+      "text": "A.  Umugese w’umuhondo (Wheat yellow/stripe rust)\nIbimenyetso\nIndwara irangwa n’ifu y’umuhondo werurutse cyangwa ujya kuba oranje. Iyo fu\niba itondetse mu turongo duto, twegeranye, kandi dutadunkanye mu burebure. Ifu\nigaragara akenshi ku mababi, rimwe na rimwe ikaboneka ku mahundo, ku nkondo\ny’ihundo no ku bikobokobo  by’amababi. Uburwayi  bukabije  butera  igwingira\nry’igihingwa, kuma kw’amababi akuma, n’igabanuka rikabije ry’umusaruro.\nIyi ndwara ikunze kuboneka mu gihe cy’ubuhehere buri hejuru ya 70% buvanze\nn’ubushyuhe buri hagati ya degere 10-20, ubwinshi bugera kuri 25.\nUko indwara ikwirakwira\nAka gahumyo gashobora gutwarwa n’umuyaga, ukakageza ku ntera ndende aho\ngashobora gutera uburwayi ku zindi ngemwe. Gashobora kandi gukwirakwizwa\nn’imyenda, intoki n’inkweto by’abagendagenda mu murimaw’ingano.Imvura cyangwa\nikime byihutisha gufatwa kw’igihingwa n’iyo ndwara.\nUburyo bwo kuyirinda no kuyirwanya\n•    Gutera ingano zihanganira iyi indwara kandi kare\n•    Kurandura ingano za kimeza ziboneka hagati y’ibihembwe by’ihinga\n•   Gusimburanya ingano n’ibindi bihingwa\n•    Gutera umwe mu miti ikurikira :\nTebuconazole nka Orius: 30ml/L 20 y’amazi\nCopper Oxychloride (Nordox, Funguran): g 30/L 20 y’amazi."
+    },
+    {
+      "id": "wheat_black_rust",
+      "type": "disease",
+      "crop_rw": "ingano",
+      "crop_en": "wheat",
+      "name_rw": "Umugese w'umukara",
+      "name_en": "Black (stem) rust",
+      "rw_alternatives": [],
+      "source_pages": "126-127",
+      "text": "B.  Umugese w’umukara (Wheat black/stem rust)\nIbimenyetso\nIndwara irangwa n’ibidomo/ibituri ku ruti, mababi, ku kivovo/ingobyi y’ikibabi no ku\nmahundo iyo ikabije kuba nyinshi. Ibidomo bigira ibara ry’umutuku ujya kuba ikigina,\nbikagenda bihinduka umutuku weruye,ikiginda kijimye, nyuma bigahinduka umukara.\nAhafashwe n’iyo ndwara harahanda. Indwara itubya umusaruro ku gipimo gishobora\nno kurenga 70%.\nUko indwara ikwirakwira\nIndwara iterwa n’agahumyo gakwirakwizwa n’umuyaga. Indwara igira ubukana mu\ngihe cy’amanywa ashyushye n’ubuhehere buhagije bwa nijoro. Umuyaga ushobora\ngukwirakwiza icyorezo kugeza ku ntera ndende cyane. Imvura igira uruhare runini\nmu gutuma agahumyo gafata ku gihingwa. Agahumyo gashobora kumara umwaka\nku myaka irwaye, ku ngano kimeza cyangwa ibindi bimera bifitanye isano n’ingano.\nUburyo bwo kuyirinda no kuyirwanya\n•   Guhinga imbuto zihanganira indwara kandi hakiri kare.\n•   Gukoresha ifumbire ikwiye ku bipimo bikwiye kandi ku gihe.\n•   Kurandura kimeza buri gihe.\n•   Kugabanya urujya n’uruza rw’abantu mu murima w’ingano.\n•   Kubagara igihe cyose ari ngombwa.\n•   Gusimburanya ingano n’ibindi bihingwa.\n•    Gutera umuti wa tebuconazole uvangwa ku gipimo cya mililitiro imwe (1)\nkuri litiro imwe (1) y’amazi. Umuti uterwa mu gihe cy’iterera, mbere y’uko\nindwara igaragara."
+    },
+    {
+      "id": "wheat_powdery_mildew",
+      "type": "disease",
+      "crop_rw": "ingano",
+      "crop_en": "wheat",
+      "name_rw": "Uruhumbu",
+      "name_en": "Powdery mildew",
+      "rw_alternatives": [],
+      "source_pages": "127-128",
+      "text": "C.  Uruhumbu (Wheat powdery mildew)\nIbimenyetso\nIndwara irangwa n’ifu y’ikijuju, isa n’ivu. Uruhumbu rugaragaracyanecyane ku ruhande\nrwo hejuru rw’amababi,ku kivovo/ingobyi y’ikibabi no ku bishishwa by’impeke ndetse\nno ku mahundo. Nyuma yo gutuma ivu ryeruruka, amababi yafashwe ahinduka\numuhondo, nyuma akuma. Iyo indwara ifite ubukana bwinshi, igihingwa kiragwa\nkubera intege nke, ikitarakura bihagije kikagwingira, impeke ntizizakomere, ahubwo\nn’izigerageje gukomera zigapfunyarara. Indwara ishobora gufataingano igihe icyo ari\ncyo cyose kuva zikiri ingemwe kugeza ziri hafi kwera. Uruhumbu rutubya umusaruro\nkugera kuri 45%.\nUko indwara ikwirakwira\nIndwara ikwirakwizwa n’umuyaga, kwanduzanya kw’ingemwe zirimu murima, kimeza\nn’ibisigazwa by’ingano zirwaye. Ubukana bw’indwara bwiyongera akenshi ku mbuto\nitihangana, ikirere gifite hejuru ya 85% by’ubutote n’ubushyuhe buri hagati ya 15 na\n20, urumuri ruke, azote nyinshi bikabije mu butaka n’ingano zicucitse zibona urumuri\nruke.\nUburyo bwo kuyirinda no kuyirwanya\n•   Guhinga imbuto zihanganira indwara.\n•   Gukoresha ifumbire mvaruganda uko bikwiye, kandi ku gihe.\n•   Kurandura kimeza buri gihe.\n•   Kubuza abantu benshi kugendagenda mu murima w’ingano\n•   Kubagara igihe cyose ari ngombwa\n•   Gusimburanya ingano n’indi myaka.\n•    Gutera umuti wa tebuconazole uvangwa ku gipimo cya mililitiro imwe (1)\nkuri litiro imwe (1) y’amazi.\nD.  Imungu\nIbimenyetso:\nImungu zitobagura intete zigateramo amagi, zigaturagiramo kandi zigatungwa\nn’ibirimo imbere. Zimwe muri izi mungu n’ibyana byazo birya intete zamenaguritse\nn’izangiritse.\nImungu mu ntete z’ingano\nUburyo bwo kuyirinda no kuyirwanya\n•    Kugirira isuku ubuhunikiro,\n•   Koresha imifuka ya PICS (Purdue Improved Crops Storage bags) irinda\nimungu:\n•   Guhungira intete n’umuti urimo Malathion + Permethrin (nka Super Skana).\nVanga g 2.5 z’umuti (Malathion+Permethrin) mu kg 1 cy’imbuto.\nE.   Inyoni (mu murima)\nIbimenyetso\nInyoni zirya imbuto y’ingano yatewe mu butaka mu gihe cy’ibyumweru 2 nyuma\ny’itera. Inyoni zirya kandi n’intete kuva mu iterera kugeza ingano zitangiye kuma.\nInyoni zishobora gutubya umusaruro kugeza ku 100% mu gihe umurima utarinzwe\nbikwiye."
+    },
+    {
+      "id": "rice_blast",
+      "type": "disease",
+      "crop_rw": "umuceri",
+      "crop_en": "rice",
+      "name_rw": "Uburima",
+      "name_en": "Rice blast",
+      "rw_alternatives": [],
+      "source_pages": "133-134",
+      "text": "A.  UBURIMA (Rice blast)\nIyi ndwara iterwa n’agahumyo bita “Pyricularia Oryzae” igafata ingingo zose harimo\nibibabi, uruti, indabo n’impeke. Ikunda gukara cyane mu buhumbikiro (pépinière),\numuceri ugeze igihe cyo guhagika, guterera n’igihe cyo kurabya. Gukoresha azote\nnyinshi mu murima, ubushyuhe bwinshi buvanze n’ubutohe bituma  iyi ndwara\nyiyongera.\nIbimenyetso\n• Mu buhumbikiro, ingemwe zirashya zikababuka zose,\n•  Amababi azaho amabara y’ikigina cyijimye ajya kuba maremare, asongoye,\ny’ikijuju hagati,\n•  Utudomo tw’icyatsi cyenda kuba ikijuju dusa nkaho turimo amazi dufite\nishusho y’uruziga cyangwa imeze nk’igi ku mababi,\n•  Ku mababi ugasangaho ibisebe by’amabara y’ikigina binini, ku mpande hasa\nn’umuhondo. Iyo amababi yafashwe cyane aruma,\n•  Iyo indabo zifashwe, ntizera, ntizizana n’imbuto. Iyo imbuto zije,zigira utubara\ntw’ikigina, kandi zigahinamirana.\nUburima bwo ku mababi                         Amahundo arwaye\nUburyo bwo kuyirinda no kuyirwanya\n•  Gutera imbuto nzima cyangwa zihanganira indwara,\n•  Gutera imbuto umuti mbere yo guhumbika (enrobage),\n•  Kubahiriza ibihe by’ihinga,\n•  Isuku mu murima nahawegereye, gutwika ibikenyeri by’umuceri  nyuma yo\ngusarura,\n•  Kuyobora amazi ahagije mu murima,\n•  Gutera ifumbire nyayo ku rugero nyarwo,\n•  Gukoresha umuti nka Tricyclazole, Tebuconazole, Benomyl."
+    },
+    {
+      "id": "rice_brown_spot",
+      "type": "disease",
+      "crop_rw": "umuceri",
+      "crop_en": "rice",
+      "name_rw": "Kubabuka k'umuceri",
+      "name_en": "Rice brown spot",
+      "rw_alternatives": [],
+      "source_pages": "134",
+      "text": "B.  KUBABUKA K’UMUCERI\nIyi ndwara iterwa n‘agahumyo bita“Helminthosporium oryzae“, igafata ingingo zose\nz’umuceri.\nIbimenyetso\n•  Ibidomo by’ ikijuju ku mababi  , byoroshye cyane kubyitiranya nibiza kubera\nuburima ariko aha utudomo tuba ari duto;\n•  Iboneka  cyane  ahantu  hari  ubutaka  buba  buretsemo  amazi  kandi\nhatakoreshejwe imvaruganda ihagije;\n•  Uduhumyo dukwirakwizwa n’umuyaga cyangwa nokuba igihingwa cyafashwe\ncyakora ku kindi;\n•  Ubu burwayi bufata igihingwa igihe icyo aricyo cyose.\nImbuto zarwaye kubabuka                                 Amababi yababutse\nUburyo bwo kuyirinda no kuyirwanya\n•  Gutera imbuto umuti mbere yo guhumbika (enrobage),\n•  Gutera imbuto nzima (zitarwaye),\n•  Kugira isuku mu murima n’ahawegereye,\n•  Gufumbira neza(gukoreshaifumbirey’imborera n’imvarugandakurugeronyarwo),\n•  Kuyobora neza amazi mu murima,\n•   Imiti ikoreshwa mu kurwanya uburima bw’umuceri ni nayo ikoreshwa mu\nkurwanya indwara yo kubabuka k’umuceri."
+    },
+    {
+      "id": "rice_yellow_mottle",
+      "type": "disease",
+      "crop_rw": "umuceri",
+      "crop_en": "rice",
+      "name_rw": "Ikivejuru",
+      "name_en": "Rice Yellow Mottle Virus (RYMV)",
+      "rw_alternatives": [],
+      "source_pages": "135",
+      "text": "C.   IKIVEJURU (Rice Yellow Mottle Virus)\nIkivejuru n’imwe mu ndwara z’amavirusi izahaza igihingwa cy’umuceri.  Iyi ndwara\nishobora gutera igabanuka ry’umusaruro riri hagati ya 25-97% iyo itarwanijwe.\nIbimenyetso\nUmuceri urwaye ikivejuru\n•  Umuceri wafashwe n’ikivejuru urangwa n’amababi afite ibara ry’umuhondo\nwerurutse kandi iyo witegereje neza ubonamo uturongo tugororotse dufite\nakabara k’icyatsi kibisi cyangwa se kabonerana;\n•  Ubushobozi bwo kubyara buragabanuka ugereranije n’umuceri muzima;\n•  Umuceri wafashwe n’indwara y’ikivejuru ukiri muto, ntuzana amahundo niyo\nkandi amahundo aramutse aje arangwamo ibihuhwe byinshi.\nUko indwara y’ikivejuru yandura n’uburyo ikwirakwizwa\nUbushakashatsibwerekanye koindwaray’Ikivejuruiterwan’udukokoturumakumuceli\nufite iyo ndwara hanyuma tukaza no kuruma ku muceli utaragerwaho n’ubwandu.\nIbyonnyi (imbeba, amafuku) kimwe n’amatungo bishobora gukwirakwiza iyo ndwara\nmu gihe birimo kugenda birya k’umuceri uri muri pepiniyeli cyangwa mu murima.\nMu murima kandi amababi y’umuceri ashobora gukubanaho bitewe n’umuyaga\nhakabaho kwanduzanya. Ibikoresho byifashishwamu buhinzibw’umuceri (amasuka,\nnanjoro, imihoro) nabyo bikwirakwiza iyi ndwara."
+    },
+    {
+      "id": "rice_stalk_eyed_fly",
+      "type": "pest",
+      "crop_rw": "umuceri",
+      "crop_en": "rice",
+      "name_rw": "Isazi y'umuceri",
+      "name_en": "Stalk-eyed fly",
+      "rw_alternatives": [],
+      "source_pages": "135-136",
+      "text": "D.   ISAZI Y‘UMUCERI\nNi agakoko ko mu bwoko bw’isazi bita Diopsis Thoracica gafite ibara ry’umukara\nahagana ku mutwe naho ahandi n’ikigina. Iyi sazi ifata amababi ndetse n’intimatima\nz’umuceri\nIbimenyetso\nIsazi itera amagi akavamo inyo ari nazo zangiza cyane. Isazi n’inyo byombi birya\namababi, bikanyunyuzamo amazi.  Izi nyo zangiza nka nkongwa zizamuka mu\nntimatima zihereye mu mizinonehozikarya umutima w’igikenyeri. Umuceri wafashwe\nutarabumbura uhinduka umuhondo. Iyo umuceri ufashwe umaze guhagika cyangwa\nmbere yo kuraba, amahundo ntiyirema neza, nta n’impeke zizamo.\nIsazi y’umuceri\nUburyo bwo kuyirinda no kuyirwanya\n•   Gusukura umurima no kubagara uko bikwiye,\n•  Kuzamura urugero rw’amazi mu mirima mu gihe hari ibimenyetso\n•   Gutwika ibikenyeri nyuma yo gusarura,\n•   Gukoresha  imiti yo kurwanya  isazi nka Deltamethrine,  Cypermethrine,\nImidachloprid ku rugero rwa 1ml z’umuti kuri 1L y‘amazi.\nE.  INYONI\nInyoni z’amoko atandukanye zonaumuceri zigatera igihombo k’umusaruro gishobora\nkugera ku rugero rwa 25%-30%. Uburyo bwo kuzirwanya n’ukurinda umuceri mu\nmirima hakoreshejwe abantu, kadahumeka cyangwa se gushyiramo izindi nyoni zirya\nizona umuceri.\nInyoni ku muceri\n9. GUSARURA\nIgihe kiboneye cyo gusarura ni iyo hafi ya 10% ry’intete ziri ku ihundo zikiri icyatsi\nkibisi nyuma y’iminsi40-50 umuceri umaze gusambura (bitewe n’ubwoko n’igipimo\ncy’ubushyuhe mu gihe umuceri uri kwera)."
+    },
+    {
+      "id": "bean_anthracnose",
+      "type": "disease",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Akaribata",
+      "name_en": "Bean anthracnose",
+      "rw_alternatives": [
+        "Nyiragakecuru"
+      ],
+      "source_pages": "140-141",
+      "text": "A.  Akaribata/Nyiragakecuru(Anthrachnose)\nIyi ndwara iterwa n’agahumyo bita “Colletotrim lindemuthianuum.” Indwara ifata\nimisogwe, amababi, imishogwe n‘imbuto.\nIbimenyetso\n•  Amabara maremare asa n’umutuku ku mababi,\n•  Amabara y’umukara y’uruziga asa n’ikigina kivanze n’ikijuju ku misogwe.\nImisogwe igaragaza uburwayi ndetse no ku mababi\nUburyo bwo kuyirinda no kuyirwanya\n»  Gutera amoko yihanganira indwara,\n»  Gutera imbuto itarwaye (yasaruwe ku misogwe itarwaye),\n»  Gusimburanya ibihingwa mu mirima.\n»  Guhungira imbuto mbere yo  kuyitera hakoreshejwe  imiti nka Benomyl\nhakoreshejwe garama ebyiri ( 2) ku kilo cy’imbuto."
+    },
+    {
+      "id": "bean_common_mosaic",
+      "type": "disease",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Kubemba",
+      "name_en": "Bean Common Mosaic Virus (BCMV)",
+      "rw_alternatives": [],
+      "source_pages": "141-142",
+      "text": "B.  KUBEMBA\nIyi ndwara iterwa na virusi yitwa bean common mosaic virus (BCMV),\nitangirira ku mababi igafata n’imishogwe ndetse n’intete. Itera igihombo\nk’umusaruro kuburyo bukabije.\nIbimenyetso:\n•   Amababi   ata ireme, akaba mato, akihina mu mpande hareba hasi,\nibishyimbo byafashwe ntibikura neza, bisa n’ibicukiranye kandi umusaruro\nukaba mucye. Amabara atandukanye aza ku mababi asa nicyatsi kivanze\nn’umuhondo.\nUburyo bwo kuyirwanya:\no   Kurandura ibihingwa birwaye bigatwikwa,\no   Guhinduranya ibihingwa simbka igihembwembere yogutera imboga mbere\nyuko uburwayibuboneka nibihembwe bitatu( 3) nyuma yuko uburwayi buza,\no   Gutera imbuto zihangania indwara\no   Gutera imiti nka Cypermethrin (cc imwe y’umuti muri litiro imwe y’amazi:\n1cc/1L), lambdacyhalothrin(1cc/1L) ndetse na Jacket(1cc/1L) kugirango\nurwanye udusimba tuyikwirakwiza."
+    },
+    {
+      "id": "bean_angular_leaf_spot",
+      "type": "disease",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Amabara akora inguni",
+      "name_en": "Angular leaf spot",
+      "rw_alternatives": [],
+      "source_pages": "142",
+      "text": "C.  AMABARA AKORA INGUNI (Angular leaf spot)\nIyi ndwara ifata amababi, imisogwe ndetse n’intete.\nIbimenyetso\nIyi ndwara irangwa n’amabara y’ikigina afite inguni ku mizi y’amababi.\nIshobora no kugaragara ku mishogwe ndetse no ntente.\nIndwara ikora amabara mu nguni y’imizi y’ibabi\nUburyo bwo kuyirinda no kuyirwanya\no   Gutera imbuto ihungiye hakoreshejwe imiti nka Benomyl cgse rhidomil no\ngukoresha amoko y’imbuto y’ibishyimbo yihanganira indwara.\no  Mu gihe urimo ubagara ukoresheje isuka irinde gukomeretsa imizi kuko\nbyatuma igihingwa gifatwa n’ ubu burwayi\no   Kwirinda gutembera mu murima igihe hatose\no   Koresha isaso kugirango itaka ridatarukira kubihingwa\no   Sukura  ibikoresho mbere  yo  kubikoresha mumirima  y’  ibishyimbo\nitandukanye\no   Twika ibisigazwaby’ibihingwa birwaye nyuma yo gusarura cgse ubigaburire\namatungo\no   Cukura utwobo duto mu murima dukamure amazi  Sukira  ubutaka\nkugihingwa kugirango imizi y’ igihingwa ikure neza\no   Tera imbuto mu ubutaka kuburyo utazitaba kure muri sentimetero eshanu.\nD.  Indwara y’ikiziga (Ascochytose)\nIyi ndwara iterwa n’uduhumyo twitwa Ascochyta phaseoli, ifata amababi,\nimisogwe ndetse n’intete."
+    },
+    {
+      "id": "bean_ascochyta_blight",
+      "type": "disease",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Indwara y'ikiziga",
+      "name_en": "Ascochyta blight",
+      "rw_alternatives": [],
+      "source_pages": "143",
+      "text": "Ibimenyetso:\nAmabara y’ikigina yeruruka agiye akora inziga nyinshi zicucitse.\nAsikoshitozi ku mababi y’ibishyimbo\nUburyo bwo kuyirinda no kuyirwanya:\n•   Gutera amoko yihanganira iyo ndwara, guhungira imbuto hakoreshejwe imiti\nnka Benomyl bakoresheje garama ebyiri (2) za buri bwoko mu kilo kimwe\ncy’ibishyimbo."
+    },
+    {
+      "id": "bean_bacterial_blight",
+      "type": "disease",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Bacteriose",
+      "name_en": "Common/Halo bacterial blight",
+      "rw_alternatives": [
+        "Ububembe"
+      ],
+      "source_pages": "143-144",
+      "text": "E.   Bacteriose (Ububembe)\nIyi ndwara ikunda kugaragara ahantu  hakonja cyane ngo mu  Majyaruguru,\nmu Uburasirazuba  n’igice cy’amajyepfo cyegeranye  n’ishyamba  rya Nyungwe\n(Nyamagabe).\nAmabara abengeranaku mababink’aho bamennyeho amavuta y’ubutoku kibabihejuru.\nUko iyo ndwara yiyongera amababi agenda ashwanyagurika yose kikagabanya\numusaruro.\nUburyo bwo kuyirinda no kuyirwanya\nIyi ndwara ntamuti wo kuyirwanya uharikugoresha imbutozindobanure ziyihanganira\nnibyo byonyine biyirwanya.\nF.  INDWARA Z’ IMIZI (Root rots)\nIbimenyetso\nKubora kw’imizi, kuma ibishyimbo bikiri bito cyangwa amababi akaba umuhondo\ncyangwa se bikuma bigeze mu rurabo. Umusarururo ukagabanuka cyane cyangwa\nukaba nta n’icyo wasarura.\nUko twayirwanya\nGuterera  igihe,  guhinduranya  ibihingwa,  kwirinda  amazi  areka mu murima\nw’ibishyimbo abuza imizi guhumeka neza, gukoresha imbuto zihanganira izo ndwara\nariko cyane cyaneibishyimbo bya mushingiriro kuko byihanganira izondwara kurusha\nibishyimbo bigufi."
+    },
+    {
+      "id": "bean_fly",
+      "type": "pest",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Isazi y'ibishyimbo",
+      "name_en": "Bean stem maggot (bean fly)",
+      "rw_alternatives": [],
+      "source_pages": "144-145",
+      "text": "G.  ISAZI Y’IBISHYIMBO (Malanagromyza phaseoli)\nIyi sazi irya ku mbuto zimaze guterwa mu ubutaka (umunigo). Ituma ibishyimbo\nbikura nabi n’amababi agahinduka umuhondo.\nUburyo bwo kuyirwanya\n•   Gufumbira uko bikwiye.\n•   Gusukira hakiri kare, bituma imizi ikura neza ikanakomera.\n•   Gusimburanya neza imyaka mu murima: ibishyimbo ntibisimburwa n’ibindi\nbinyabisogwe mu murima nka soya, amashaza, inkori, imikunde cyangwa\nibindi bishyimbo.\n•   Gutera umuti nka “imidacloprid” ku rugero rwa mililitiro y’umuti bavanga na\nlitiro imwe y’amaz (1ml /1l )"
+    },
+    {
+      "id": "bean_black_aphid",
+      "type": "pest",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Ubuhunduguru",
+      "name_en": "Black bean aphid",
+      "rw_alternatives": [],
+      "source_pages": "145",
+      "text": "h. Ubuhunduguru (Aphis fabae)\nUtu dukoko dufata igice cyose cyo hejuru cy‘igishyimbo. Utu dukoko akenshi dusa\nn’umukara twibumbira hamwe munsi y’ amababi y’ ibishyimbo cgse k’uruti. Iyo ari\ntwinshi mu gihe cy’uruyange cgse ururabo bishobora kugabanya umusaruro cyane.\nIbimenyetso:\nIbishyimbo byafashwe bikura nabi, amababi agahinduka umuhondo, igishyimbo\ngishobora no kuba gitwikiriwe  n’ibintu bifata nk’ubujeni; agahunduguru gakora\nagahumyo kirabura kagakuriramo.\nUbuhunduguru bwirabura ku bishyimbo\nUburyo bwo kuyirinda no kuyirwanya\n•   Uburyo budahenze busaba gukoresha urusenda, ivu, isabune, amaganga\nbivanze n’amazi.\n•   Bubaye  budapfuye  tera  umuti wa  Profenofos 40g  +  Cypermethrin\n4g:1ml/1Litiro y‘amazi.\n•   Iyo hagaragaye utu dusimba ku gice gito cy‘umurima w’ibishyimbo  ni\nngombwa gutera ku bihingwa byose."
+    },
+    {
+      "id": "soy_rust",
+      "type": "disease",
+      "crop_rw": "soya",
+      "crop_en": "soybean",
+      "name_rw": "Umugese",
+      "name_en": "Soybean rust",
+      "rw_alternatives": [],
+      "source_pages": "151-152",
+      "text": "A.  UMUGESE\nIyi ndwara iterwa n’agahumyo ko mu bwoko bwaPhakospora pachyrhizi. Uburwayi\nbuhera ku mababi yo hasi bikagenda bizamuka hejuru.\nIbimenyetso\n•  Amababi yafashwe agaragazwa n’ifu y‘ikigina gishyira umutuku igaragara ku\nruhande rwo munsi y‘amababi.\n•  Amababi yafashwe agira amabara y’umuhondo ku ruhande rwo hejuru\nnyuma agacikagurika.\nSoya yafashwe n’ umugese\nUburyo bwo kuyirinda no kuyirwanya\n•   Kubahiriza gahunda yo gusimburanya ibihingwa mu murima;\n•   Gutera imbuto nziza yujuje ubuziranenge bwemewe;\n•   Gukoresha imbuto zihanganira iyo ndwara;\n•   Gutera imbuto  ihungije umuti wica uduhumyo dutera  iyo ndwara nka\nCarbendazim ku rugero rwa: 800 gr/1 kg cy‘imbuto;\n•   Mugihesoyayafashwetera umwe umutiikurikira:Azoxystrobin(Azoxystrobin:\n10gr/20L z’amazi) , Benomyl (Benomyl: 20 gr / 20 L z’amazi); Tebuconazole\n20 ml/20L z’amazi cg Copper hydroxide 30 g/20L z’amazi"
+    },
+    {
+      "id": "soy_mosaic",
+      "type": "disease",
+      "crop_rw": "soya",
+      "crop_en": "soybean",
+      "name_rw": "Kubemba",
+      "name_en": "Soybean mosaic virus",
+      "rw_alternatives": [
+        "Mozayike"
+      ],
+      "source_pages": "152",
+      "text": "B.  KUBEMBA/MOZAYIKE (Mosaic Virus)\nKubemba kwa soya biterwa n’agakoko ko mu bwoko bwa virus.\nIbimenyetso:\nAmababi yafashwe arapfunyarara imitwe yayo igasa nk’ishinze, hanyuma igihingwa\nkiragwingira ntigikure.\nAmababi ya soya yabembye\nUburyo bwo kuyirinda no kuyirwanya\n•    Kubahiriza gahunda  yo gusimburanya  ibihingwa mu murima  (soya\nntisimburana n’ibindi binyamisogwe);\n•    Gutera imbuto nziza yujuje ubuziranenge bwemewe yasaruwe mu murima\nutaragaragayemo indwara yo kubemba;\n•   Kurandura mu murima soya yabembye;\n•    Gutera umuti wica udusimba nk’ubuhunduguru (aphids) kuko aritwo\ntuyikwirakwiza."
+    },
+    {
+      "id": "soy_aphids",
+      "type": "pest",
+      "crop_rw": "soya",
+      "crop_en": "soybean",
+      "name_rw": "Inda",
+      "name_en": "Aphids",
+      "rw_alternatives": [
+        "Ubuhunduguru"
+      ],
+      "source_pages": "153",
+      "text": "C.  INDA/UBUHUNDUGURU\nInda cg ubuhunduguru ni agasimba gatungwa no kunyunyuza ibimera gafashe\nkumababi yabyo.\nZikwirakwiza virusi nyinshi zitera indwara. Ikindi nuko umushongi w’inda ukurura\nuduhumyo tw’umukara dutwikira ikibabi bigatuma kidakora neza ibitungagihingwa.\nUburyo bazirinda no kuzirwanya\n•   Terera igihe,\n•   Ubahiriza igerambuto riteganywa\n•   Gufumbira no kubahiriza imirimo yose ikorerwa soya kugirango ikure neza\n•   Tera imiti yica udusimba nka Lambda-Cyhalothrin:1 ml/1L y’amazi cyangwa\nAzadiractin 0.3% EC: 1ml/1L y’amazi."
+    },
+    {
+      "id": "soy_leaf_folder",
+      "type": "pest",
+      "crop_rw": "soya",
+      "crop_en": "soybean",
+      "name_rw": "Nyamwihina",
+      "name_en": "Leaf folder",
+      "rw_alternatives": [],
+      "source_pages": "153-154",
+      "text": "D.  NYAMWIHINA\nNyamwihina niagakoko ko mu bwokobw’ibinyugunyugu kitwaLamprosema indicata.\nIbimenyetso:\nIgihingwa cyafashwe kigaragazwa n’amababiazingiye hamwe nk’azirikishije utudodo\nNyamwihina yihishemo imbere.Nyamwihina yangiza ikibabi ihereye mu nsi kandi\nitagipfumuye. Igaragara cyane mu gihe cy’izuba.\nUburyo bwo Kuyirinda no Kuyirwanya\n-    Guhingira igihe;\n-    Gutera imiti nka:\n-    Cypermethrin: 20 ml / 20 L amzi\n-    Lamda-Cyhalothrin: 20 ml/20 L y’amazi\n-    Azadirachtin: 20 ml/20 L y’amazi\n-    Acetamiprid: 10ml/ 20L z‘amazi.\nE.  INUMA N’ INKOKO\nUburyo bwo Kuzirinda\n•   Mugihe kitera twikira neza imbuto ku buryo itagaragara/itanama hejuru\n•   Kurinda umurima kuva soya imaze guterwa kugera byibuze ku byumweru\nbibiri.\n•   Gusarura soya yeze neza itaramenekera mu murima.\n10. IGIHE SOYA YERERA N’UMUSARURO WAYO\nSoya yera hagati y’iminsi 90 kugeza ku minsi 120 bitewe n’ubwoko bwayo. Mu gihe\nhakoreshejwe inyongeramusaruro zikenewe hashobora kuboneka umusaruro  uri\nhagati ya Kg 1,200 na Kg 3,000 hakurikijwe ubwoko (variety).\n11. GUSARURA\n•   Soya isaruwra igihe amababi yahindutse kaki;\n•   Bukatira soya ahagana hasi ku ruti kugira ngo umunyu wa Azote uri mu\nduheri turi ku\n•   mizi ya Soya ugume mu butaka ;\n•   Gusarura igihe cy’amafu/hahehereye  mugitondo mu kwirinda ko Soya\nisadagurikira mu murima."
+    },
+    {
+      "id": "banana_xanthomonas_wilt",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Kirabiranya",
+      "name_en": "Banana Xanthomonas Wilt (BXW)",
+      "rw_alternatives": [],
+      "source_pages": "159-160",
+      "text": "A.   Kirabiranya (Banana Xanthomonas Wilt)\nN’indwara ifata amoko yose y’insina. Iterwa na bagiteri (Xanthomonas campestris\npv musacearum) igakwirakwizwa n’inzuki zitara ubuki (ziyikura ku nsina zirwaye\nzikajya ku nsina nzima), imibyare irwaye n’ibikoresho byakoreshejwe mu murima\nurwayentibisukurwe nabyo bikwirakwiza iyi ndwara.\nIbimenyetso\n-    Insina yafashwe, amakoma yayo ararabirana,akaba nkayahiye hanyuma\nakarabirana akuma;\n-   Umutumba wayo, mu nguri, mu mwanana no mu mabere y‘igitoki havamo\namashyira y’umuhondo iyo ubikase;\n-     Igitoki gitangira kuneka kitarakomera; iyo umanyuye ibere usangamo ibara\nry’ikigina imbere;\n-   Umwanana uruma.\nUrutoki rurwaye kirabiranya\nUburyo bwo kwirinda kirabiranya mu gihe itaragera mu murima wawe\n•   Guhora ugenzura umurima wawe igihe uri mu karere kirabiranya yagezemo;\n•  Guca umwanana ukoresheje isando amabere yanyuma akimara gusohoka\nmu mwanana;\n•   Gutera imibyare myiza nk’ivuye muri laboratoire;\n•   Kwirinda gutizanya ibikoresho bikoreshwa mu rutoki;\n•   Kwirinda kugendagenda mu murima urimo uburwayi haba abantu ndetse\nn’amatungo,\n•  Gutema no gutaba insina zirwaye.\nUburyo bwo kurwanya kirabiranya igihe yageze mu murima\n•   Kurandura insina n’imizi, n’igitoki cyayo bakabitemagura noneho bakabitaba\nmu cyobo ku buryo itongera gushibuka;\n•   Kureka ibyobyatabwe bikabanza bikabora nibura mu gihe cy’amezi atandatu.\nMuri icyo gihe ntansina cyangwa ibishibuka byazo bigomba kuba aho\nharanduwe insina;\n•    Iyi ndwara ishobora kugaragara ku nsina zimwe na zimwe mu rutoki ariko\nntigaragare kuzindi. Insinazitagaragaza ibimenyetsontibivuga ko zitarwaye,\nkuko bifata amezi atatu kuva insina ifashe n’agakoko (bagiteri) kugirango\nigaragaze ibimenyetso."
+    },
+    {
+      "id": "banana_fusarium_wilt",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Kabore",
+      "name_en": "Fusarium wilt (Panama disease)",
+      "rw_alternatives": [],
+      "source_pages": "160-161",
+      "text": "B.  Kabore (Fusarium wilt)\nKabore n’indwara iboneka mu Rwanda hose. Iterwa n’agahumyo kaba mu butaka\nbita“Fusarium oxysporum f.sp. cubens” , kamara imyaka irenga mirongo itanu kakiri\nmu butaka katarapfa, akaba ariyo mpamvu aho yagaragaye utera amoko yandi atari\nKamaramasenge, Kayinja (Gisubi) na Gros Michel kuko ariyo yibasira.\nIbimenyetso\n•  Amakoma akuze agenda aba umuhondo. Uko hashira iminsi niko amakoma\nmato nayo afatwa yose akaba umuhondo, akaraba, akuma, agatendera ku\nmutumba asa n’akoze ijipo, nyuma insina yose ikuma;\n•  Rimwe na rimwe umutumba w’insina irwaye urisatura cyangwa ukavunika;\n•   Imbere h’inguri n’umutumba hahindura ibara rijya gusa n’umutuku w’ibihogo\nkandi hakanuka."
+    },
+    {
+      "id": "banana_sigatoka",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Sigatoka y'umukara & y'umuhondo",
+      "name_en": "Black and yellow Sigatoka",
+      "rw_alternatives": [],
+      "source_pages": "161-162",
+      "text": "Ibimenyetso bya kabore ku makoma no ku mutumba\nUburyo bwo kuyirwanya\n•   Gutera imibyare itarwaye,\n•   Kurandura  insina  zagaragayeho  ubwo  burwayi,  n’imizi  bikumishwa\nbigatwikwa; cyangwa bikagaburirwa amatungo,\n•   Birabujijwe gukoresha nk’isaso mu murima insina zagaragayeho uburwayi;\n•   Kudatera imibyare yavuye mu murima wagaragayemo uburwayi;\n•   Gutera ubwoko bw’insina bwihanganira kabore, harimo FHIA 17, FHIA 25...\nC.  Indwara zifata amakoma\nHariSigatokay’umukara(Cercosporiose) iterwan’ikinyabuzimakitwaMycosphaerella\nFijiensis,  na Sigatoka y’umuhondo iterwa n’ikinyabuzima kitwa Mycosphaerella\nmusicola n’indwara y’ibibara ifata amakoma (Cladosporiose) iterwa n’ikinyabuzima\ncyitwaPericoniellasapientumicola.Ziterwan’ibinyabuzimabyomubwoko bw’imiyege\n(uduhumyo), bizana ibibara ku makoma (ugasanga hari ibice byumye mu makoma).\nZikunze kuba nyinshi mu gihe cy’imvura kurusha mu gihe cy’izuba.\nIbimenyetso\nSigatoka y’umuhondo isiga uturongo tw’umuhondo kurukoma, tugeraho tugahinduka\nibara ry’ibihogo bijya kuba  uruziga. Naho Sigatoka y’umukara izana uturongo\ntw’ibihogo dukura tugahinduka ikibara  kinini cy’umukara, nyuma kikaba  ikijuju\nahagana hagati.\nSigatoka y’umukara                                Sigatoka y’umuhondo\nUburyo bwo kuyirwanya\n•   Kugirira  isuku  urutoki rwawe  (kurukorera  neza,  urumuri  rukabasha\nkwinjiramo) ;\n•   Kwirinda gutera insina ahantu hari ubutaka butose (mu gishanga cg ahandi\nhari amazi menshi) ;\n•   Hari n’amoko yihanganira ubu burwayi nka FHIA17 na FHIA25."
+    },
+    {
+      "id": "banana_bunchy_top",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Tsindika",
+      "name_en": "Banana Bunchy Top Virus (BBTV)",
+      "rw_alternatives": [],
+      "source_pages": "162-163",
+      "text": "D.   Tsindika (Banana Bunchy Top Virus)\nIyi ndwara iterwa na virusi. Ikwirakwizwa n’agakoko kitwa Pentalonia nigronervosa.\nIfata amoko yose y’nsina. Mu Rwanda iboneka i Cyangugu, cyane cyane mu kibaya\ncya Bugarama ariko imaze no kugaragara no mu bice bya Rusizi na Nyamasheke.\nIbimenyetso\n•  Umubyare cyangwa insina ifashwe ikiri nto ntikura nkisanzwe izana ama-\nkoma menshi cyane insina ikamera nk’indabyo,\n•  Rimwe narimwe kumuzenguruko w’amababi hagira ibara ry’umweru Insina\nifashwe ari nkuru ntigira ishusho y’indabyo,\n•   Ibimenyetso bigaragara hasi k’umutumba no ku makoma hazaho utudomo\ntw’icyatsicyererutsekivanzen’icyatsikijimye dukozeishushoy’urukiramende.\nUburyo bwo kuyirwanya\n»    Gutera insina zitarwaye;\n»   Kurandura insina zirwaye zidatinze n‘izigeranye n’izirwaye;\n»    Kwirinda gutera insina zivuye mu karere iyo ndwara yiganjemo."
+    },
+    {
+      "id": "banana_streak_virus",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Imfunyarazi y'insina",
+      "name_en": "Banana Streak Virus (BSV)",
+      "rw_alternatives": [],
+      "source_pages": "163",
+      "text": "E.   Imfunyarazi y’insina (Banana Streak Virus (BSV)\nVirus ikwirakwizwa n’agahunduguru kirabura cyangwa k’icyatsi kibisi kitwa Aphis\ngossypii (insecte).\nIbimenyetso byayo\n•   Uturongo tw’umuhondo ku makoma,hanyumatugahinduka ibihogo byirabura\nkandi urukoma rugahinyagara;\n•  Rimwe na rimwe umwumba urukuma;\n•  Rimwe na rimwe, insina ibora imbere mu mutumba;\n•   Insina iyo zannye igitoki gikomeza kureba hejurukikarinda gikomera kitareba\nhasi (kuko umwanana udakomeza gukura);\n•   Agatoki kaba gato.\nKuyirinda no kuyirwanya\n•   Kwirinda gutera imibyare utizeye ubuzima bwayo;\n•   Igihe yageze mu murima kurandura insina zarwaye ukazitaba;\n•   Gukorera isuku mu rutoki bituma udukoko tuyikwirakwiza tutabona aho tuba;\n•   Gufumbira, gusasira no gufata neza urutoki bituma rugira imbaraga zo\nguhangana n’ibimenyetso byayo.\nKurandura  insina  zafashwe. Bisaba guhora  ugenzura  insina zafashwe zose\nukazirandura. Kugirango ibyo bigerweho,  ni ngombwa kugira ubushobozi bwo\ngutahura ibimenyetso by’indwara itaraba ikigugu."
+    },
+    {
+      "id": "banana_armillaria",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Indwara ituma inguri ibora",
+      "name_en": "Armillaria corm rot",
+      "rw_alternatives": [],
+      "source_pages": "164",
+      "text": "F.   Indwara ituma inguri ibora\nIyi ndwara ikunze kugaragara mu rutoki bateye mu murima batemyemo ishyamba.\nIterwa n’ubwoko bw’imiyege bwitwa Armillaria sp. Buba ku bwoko bw’ibiti bimwe na\nbimwe. Iyo miyege ikomeza kwibera mu mizi y’ibishyitsi by’ibiti byatemwe, hanyuma\nikigabiza insina zitewe muri uwo murima inyuze mu nguri no mu mizi.\nIbimenyetso\n•   Urebeye inyuma, ibimenyetso by’iyindwara bisa n’ibya kirabiranya (amakoma\ny’insina aba umuhondo ubundi akuma);\n•   Iyo ugenzuye inguri, ubona imirongo y’umweru y’imiyege;\n•   Rimwe na rimwe ku nguri y’insina hazaho imiyege imeze nk’ibihumyo;\nKuyirinda no kuyirwanya\n•   Kwirinda gutera insina ahantu hakiva ishyamba;\n•   Igihe insina zafashwe barandura insina zirwaye bakazitwika, hanyuma\nbagatera insina nzima kuri metero nke uvuye aho iyari irwaye yariteye."
+    },
+    {
+      "id": "banana_anthracnose",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Akaribata",
+      "name_en": "Banana anthracnose",
+      "rw_alternatives": [],
+      "source_pages": "164-165",
+      "text": "G.  Akaribata (Anthracnose)\nIyi ndwara iterwa n’ubwoko bw’imiyege yitwa Colletotrichum musae kandi yibasira\nigitoki. Ikunze gufata ibitoki by’inyamunyo.\nIbimenyetso\n•  Utudomo twirabura dufata ku ndabyo no ku gishishwa no ku mitwe\ny’amabere y’igitoki. Utwo tudomo dukomeza gukura, amaherezo tukimbika\nkandi tugaterana tugakora ikibara kinini ku gitoki (ibere);\n•   Uretse isura yangirika, iyo ndwara nta kindi itwara igitoki ubwacyo.\nKuyirinda no kuyirwanya\n•   Kugirira isuku urutoki rwawe (rukoreye neza kandi urumuri rwinjiramo),\nbituma iyo miyege itabona aho yihisha;\nIgihe yageze mu rutoki n’ukongera isuku no gufunika igitoki n’isashe zabugenewe\nkicyana kugeza gisaruwe."
+    },
+    {
+      "id": "banana_cigar_end_rot",
+      "type": "disease",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Igikongoro",
+      "name_en": "Cigar end rot",
+      "rw_alternatives": [],
+      "source_pages": "164-165",
+      "text": "H.  Igikongoro (Cigar end rot)\nIterwa n’agahumyo bita “Stachylidium theobromae”. Ikunze kuba ahantu hakonje,\nigakwirakwizwa n’udukoko tujya gutara ubuki mu ndabyo z’ibitoki.\nIbimenyetso\n•   Imitwe  y’amabere  isa  nk’itabi  ry’isegereti  batwitse  ariko  ritaragusha\numuyonga.\nUburyo bwo kuyirwanya\n•   Kuzirika umwanana  n’akagozi mu gihe  insina yana kugirango ingobyi\n(ibikobokobo) zitwikira indabyo ntizifunguke (bituma indabyo zitinjirwa na\ntwadukoko tuza gutara ubuki mu ndabo).\n10. IBYONNYI BYANGIZA INSINA"
+    },
+    {
+      "id": "banana_weevil",
+      "type": "pest",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Ibivumvuri",
+      "name_en": "Banana weevil",
+      "rw_alternatives": [],
+      "source_pages": "165-166",
+      "text": "A.   Ibivumvuri (Banana weevils)\nIkivumvuri gikuru gitera amagi hafi y’inguri y’insina cyangwa mu bisigazwa by’insina\nahari ubuhehere. Iyo ayo magi amaze guturaga, ibishorobwa bivuyemo bicukura\nimyobo mu nguri no mu mutumba ariko bigenda byangiza. Ibyo bishorobwa birakura\nbikavamo ibivumvuri. Bifata iminsi hagati ya 30 na 40 kugirango igi riturage rizagere\nubwo rivamo ikivumvuri gikuru. Ikivumvuri gikuru cy’ikigore gitera amagi 96 ku munsi\nkandi gishobora kumara imyaka iri hagati 3-4. Bityo rero, ibivumvuri bitarwanyijwe\nbishobora kwangiza urutoki cyane.\nIbimenyetso:\n-    Bibangamira insina ntizamure neza amazi n’ibiyitunga;\n-    Insina ikura nabi kandi ikananuka;\n-    Insina itinda kwana;\n-   Umusaruro uragabanuka;\n-   Rimwe na rimwe insina irangirika burundu;\n-   Mu nsina zazonzwe cyane n’ibivumvuri, umutumba uvunikira aho ufatanira\nn’inguri.\nUko barwanya ibivumvuri byangiza insina:\n-    Gutera imibyaremizima itarangijwen’ibivumvuri (iyouhase inguriugasanga\nyarariwe urayijugunya, ifite imyobo muinshi);\n-    Inguri imaze guhatwa itera mugihe kitarenze iminsi itanu;\n-    kugirira  isuku  urutoki  (gushangurura,  gutemagura imitumba  y’insina\nzisaruwe no kuyisanza, gucoca inguri kugirango zume);\n-   Gutega ibivumvuri ukoresheje imitumba y’insina zasaruwe. Imitego yatezwe\nitegurwa nyuma y”amasaha 24, ukavana mo ibivumvuri biri mu mitego\nukajya kubitwika. Umutego uwusubizaho kandi ushobora gukoreshwa\ninshuro eshatu gusa. Nyuma y’iminsi itatu, uhindura umutego (umutumba\nmushya)."
+    },
+    {
+      "id": "banana_nematodes",
+      "type": "pest",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Amashanya",
+      "name_en": "Nematodes",
+      "rw_alternatives": [],
+      "source_pages": "166-167",
+      "text": "B.   Amashanya (Nematodes)\nAmashanya n’ubwoko bw’ibyonnyi bitagaragarira amaso, biba mu butaka, mu mizi\nn’inguri z’insina. Arya imizi agatuma yangirika. Ubwoko bw’amashanya bwangiza\ncyane (bwitwa Rhodopholus similis) bukunze kuboneka mu kibaya cya Rusizi (mu\nBugarama).\nAkenshi ibimenyetso by’amashanya byitiranywa n’ibimenyetso byo kubura ifumbire\nn’amazi. Ibyo bimenyetso ni ibi:\n-    Imizi irangirika ntishobore kuzamura amazi n’ibitunga insina;\n-    Insina ikura nabi igahinyagara;\n-    Insina itinda kwana;\n-     Igira igitoki gito;\n-    Insina zirandukana n’imizi n’uyo hatari ibibazo by’umuyaga\nUko warwanya amashanya\n-   Uguteraimibyaremizimakandiigaterwamumurimamuzima(utaragaragaye\nmo ibyonnyi);\n-   Guhata umubyare ugiye gutera ugakuraho  imizi, ukawinika mu mazi\nashyushye yabize amasegonda 30;\n-    Urutoki rwafashwe rugomba kurimburwa, umurima ugahingwamo indi\nmyaka (imyumbati, ibijumba n’ibindi urandura insina zishibuka) mu gihe\ncy’imyaka ibiri, nyuma ushobora kongera guterwamo urutoki.\nC.  Udukoko twitwa “Thrips”\nMu myaka icumi ishize habonetse udukoko twitwa “Chaetanaphothrips signipennis”\ncyangwa Thrips, twinjira mu mabere y’igitoki duciye mu ndabyo igihe kirimo kwana.\nUtu twangiza igishishwa (uruhu) rw’amabere y’igitoki rukagira amabara y’ibihogo\nbyegera umukara.\nUburyo bwo Kuzirwanya\n»   Gukorera urutoki rwawe neza (kwicira, gushangurura, gukonyorera n’ibindi\nbyose bituma urutoki rugira isuku kandi rukinjiramo urumuri;\n»    Kwihutira gukuramo igitoki cyafashwe vuba kandi ukirinda gusubiza mu\nmurima shishwa byacyo;\n»    Bikabije ushobora gutera umuri “Nimbecidine (0.5%)” ku makoma yinsina\ncyangwa ukayitera ukoresheje urushinge mu mwano (amabere y’insina\natarasohoka)."
+    },
+    {
+      "id": "potato_late_blight",
+      "type": "disease",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Indwara y'imvura",
+      "name_en": "Potato late blight",
+      "rw_alternatives": [
+        "Mildiou"
+      ],
+      "source_pages": "171-172",
+      "text": "A.  INDWARA Y’IMVURA / Mildiou\nNi indwara iterwa n’agahumyo bita “Phytophtora infestans”. Ifata amababi, imigozi\nn’ibirayi biri mubutaka. Iyo ndwara iterwa n’imvura nyinshi. Igihingwa cyafashwe\nkizana urubobi ku mababi no ku migozi; nyuma akaba umukara. Iyo bikabije ugira\nngo umurima wababutse.\nIfoto: Indwara y’imvura ku birayi\nUburyo bwo kuyirinda no kuyirwanya:\n1.   Gutera ubwoko bw’imbuto y’ibirayi bwihanganira iyo ndwara\n2.   Gutera imbuto nziza ifite icyemezo cy’ubwiza;\n3.  Guhinga  ibirayi mu murima umaze  nibura ibihembwe  bibili by’ihinga\nudahinzemo ibirayi;\n4.   Kurandura   ibirayi  byimejeje  kuko  bishobora  kubika   iyo  ndwara\nbikayikwirakwiza mumurima;\n5.   Gutera umuti wa Ridomili (Ridomil) ku mababi hose (gr 50 muri litiro 20\nz’amazi) inshuro  ebyiri (mu ntera y’iminsi 7)  ibirayi bikimara kumera.\nNyuma y’ibyumweru bibiri batera umuti wa Ditane ku mababi hose (gr 50\nmuri litiro 20 z’amazi) bagatera inshuro 1 buricyumweru mu gihe cy’imvura\nkugeza ibirayi byeze.\n6.   Gusukira itaka neza ku birayi bituma ibirayi biri mu butaka bitandura."
+    },
+    {
+      "id": "potato_bacterial_wilt",
+      "type": "disease",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Kirabiranya",
+      "name_en": "Potato bacterial wilt",
+      "rw_alternatives": [
+        "Bacteriose"
+      ],
+      "source_pages": "172-173",
+      "text": "B.   KIRABIRANYA/Bacteriose\nIterwa na Bagiteri bita « Ralstonia solanacearum ». Ishobora guterwa no guhinga\nibirayi mu murima urimo bagiteri zitera iyo ndwara cyangwa se izo bagiteri zibitse\nmu mbuto y’ibirayi yatewe.\nIBIMENYETSO\n1.   Kurabirana kw’imigozi y’ibirayi, amababi agahinduka icyatsi kibisi cyeruruka\nnyuma akuma\n2.   Iyo uranduye umugozi ubona mu maso  y’ikirayi cyezeho haturukamo\namatembabuzi y’umweru anuka ameze nk’amashyira; iyo ugitemye usanga\nimbere hari uruziga rw’umuhondo ushyira ibihogo.\nIfoto: Indwara ya kirabiranya mu nda y’ikirayi                  Ifoto: Indwara ya kirabiranya ku migozi\nUburyo bwo kuyirinda no kuyirwanya:\n•   Gutera ubwoko bw’imbuto y’ibirayi bwihanganira iyo ndwara\n•   Gutera imbuto nziza ifite icyemezo cy’ubwiza;\n•   Gutera imbuto nzizay’ibirayibyasaruwe mumurimautaragaragayemo iyondwara;\n•   Guhinga  ibirayi mu murima umaze  nibura ibihembwe  bibili  by’ihinga\nudahinzemo ibirayi;\n•   Kurandurana ibirayi byafwashwe n’ubutaka bwabyo bigatabwa mu cyobo\nkure y’umurima;\n•   Kurandura ibirayi byimeza mumurima igihe cyose bibonetse\n•   Gutoranya ibirayi bigaragaza ibimenyetso by’uburwayi mu bindi mbere yo\nguhunika.\nIfoto: Kurandura ibirayi birwaye Kirabiranya"
+    },
+    {
+      "id": "potato_viruses",
+      "type": "disease",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Imfunyarazi",
+      "name_en": "Potato viruses",
+      "rw_alternatives": [],
+      "source_pages": "174",
+      "text": "C.  IMFUNYARAZI\nNi indwara iterwa na Virusi.\nIBIMENYETSO\n•  Amababi  areruruka nyuma  agapfunyarara,  imitwe y’amababi ikamera\nnk’amahembe;\n•   Imigozi ntikura neza, iba migufi, ishoranabi kandi igashora uturayi duto kandiduke.\nIfoto: Imfunyarazi ku birayi\nUburyo bwo kuyirinda no kuyirwanya:\n•   Gutera ubwoko bw’imbuto y’ibirayi bwihanganira iyo ndwara\n•   Gutera imbuto nziza ifite icyemezo cy’ubwiza;\n•   Gutera imbuto nzima zasaruwe mu murima utaragaragayemo iyo ndwara;\n•   Kurandura ibirayi birwaye ndetse n’ibyimejeje kuko bishobora kubika iyo\nndwara;\n•   Gutera umuti wica uduhunduguru/inda z’ibirayi (aphids) dukwirakwiza iyo\nvirusi, batera imiti nka Rocket 44EC (Profenofos 40% + cypermethrin 4% EC)\nmililitiro 1 ivangwa muri litiro 1 y’amazi."
+    },
+    {
+      "id": "potato_leafminer",
+      "type": "pest",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Urunyo rw'ibirayi",
+      "name_en": "Leafminer",
+      "rw_alternatives": [],
+      "source_pages": "174-175",
+      "text": "D.  URUNYO RW’IBIRAYI\nUrunyo rw’ibirayi ruva mu magi aterwa n’agakoko ko mu bwoko bw’isazi yitwa\nLiriomyzasp. Iyo saziicautwenge mumababiigateramo amagi.Ayo magiasohokamo\ninyo zikurira mu mababi zikanayarya.\nIBIMENYETSO\nUrunyo rw’ibirayi ruba mu mababi imbere, rukarya amababi rucamo inzira uko rugenda\nrwimuka. Izo nzira zigaragara inyuma ku mababi mu ibara ryenda gusa n’ikijuju.\nInzira zakozwe n’urunyo ku mababi\nUburyo bwo kurwirinda no kururwanya:\n•   Guhingira igihe cyagenwe cyo gutera ibirayi\n•   Kurima no gutabira byibuze icyumweru mbere yo gutera ibirayi mu murima\nkugira ngo udusimba twicwe n’imirasire y’izuba ;\n•   Gutera umuti wica urunyo nka Imidachloprid  (mililitiro 30 muri  litiro 20\nz’amazi) cyangwa Abamectin (garama 18 muri litiro 1 y’amazi)."
+    },
+    {
+      "id": "potato_cutworm",
+      "type": "pest",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Inanda",
+      "name_en": "Cutworm",
+      "rw_alternatives": [],
+      "source_pages": "175",
+      "text": "E.   INANDA (Cutworm): Urunyo rusa n’ umukara cyangwa ikigina\nIbimenyetso\n•   Inanda ikata igihingwa ahagana hasi ku ruti cyangwa ikagikatira mu butaka\n•   Iyo inanda zikomeje kubaho, zitangira kurya n’ibirayi.\nUburyo bwo kuyirwanya\n•   Gukata ibyatsiku nkengero z’umurima aho zishobora kwihisha mbere yogutera;\n•   Kubagara uko bikwiye no kugenzura umurima kare mugitondo ugatoragura\ninanda ukazica."
+    },
+    {
+      "id": "potato_powdery_scab",
+      "type": "disease",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Indwara y'ubuheri bufite ifu",
+      "name_en": "Powdery scab",
+      "rw_alternatives": [],
+      "source_pages": "175-176",
+      "text": "F.   Indwara y’ubuheri bufite ifu (Galle poudreuse)\nIkiyitera: Agahumyo kitwa Spongospora subterranea\nIbimenyetso:\nUbuheri buza ku kirayi kiri mubutaka nyuma uruhu rugasaduka hakavamo ifu. Iyo\nubwo buheri ari  bwinshi,  ibirayi  ntibikura neza. Iyo ndwara ikwirakwizwa cyane\nn’imbuto zirwaye. Ikunda kugaragara mu butaka bukonje kandi  butose.\nKuyirwanya:\n•   Gukoresha imbuto zitarwaye;\n•   Gusimburanya ibirayi n’ibindi bihingwa mu murima\nIfoto: Indwara y’ubuheri bufite ifu"
+    },
+    {
+      "id": "potato_dry_rot",
+      "type": "disease",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Indwara y'ububore bwumye",
+      "name_en": "Dry rot",
+      "rw_alternatives": [],
+      "source_pages": "176-177",
+      "text": "G.  Indwara y’ububore bwumye (Pourriture sèche)\nIkiyitera:\n•  Uduhumyo bita Fusarium spp n’utundi Phona exigua Var. exigua. Utwo\nduhumyo dutera ububore bwumye butanuka bw’ibirayi mu gihe bihunitse.\n•   Iyo ari Fusarium, imbere mu kirayi, ububore butanga ifu y’umweru\n•  Phona exigua ifata igice kimwe cy’ikirayi mu gihe Fusarium yo itera ububore\nbw’ikirayi cyose, inyuma hariho ifu y’umweru.\nIbimenyetso:\nKu kirayi hazaho ububore bwijimye buhera inyuma bwinjra mu kirayi. Ikirayi gikomeza\nkubora buhoro buhoro, uruhu rugapfunyarara.\nIfoto: Indwara y’ububore bwumye\nKuyirwanya:\n•   Gusukura ikigega\n•   Gusarura no gufata neza ibirayi mu buhunikiro\n•   Gusarura neza udakomeretsa ibirayi no gufata neza ibirayi mu buhunikiro\n10. KUNYOMORA\nMbere yo gusarura, ibirayi biranyomorwa\nKunyomora bituma uruhu rw’ibirayi rukomera rukabirinda kwangirika mu kubihunika\nkandi bituma indwara ziri mu mababi no mu migozi zidakomeza kororoka mu birayi\nbiri mubutaka.\nKandagiza ibirenge byombi aho ikirayi gitereye kubutaka ufate imigozi y’ ikirayi n’\namaboko yombi, ushikuze / urandure witonze wirinda gukomeretsa inkondo y’ikirayi\nmu butaka, nk’uko ifoto iri hepfo ibigaragaza.\nKunyomora hakoreshejwe umupanga nabyo birakorwa ugatema imigozi y’ibirayi\nbyibuze kuri 10cm uturutse ku butaka.\nKunyomora bikorwa nibura mbere y’ibyumweru 2 kugirango usarure.\nIfoto: Ibirayi byeze neza bigeze igihe cyo kunyomorwa\n11. GUSARURA/GUKURA IBIRAYI\n•  Kura ibirayi mu murima utabikomeretsa kandi ubimaremo;\n•    Ibirayi bikomeretse cyane bigomba gutoranywa bikaribwa vuba;\n•    Ibirayi bikurwa mu gihe ubutaka bwumutse kandi hari umucyo (nta mvura);"
+    },
+    {
+      "id": "cassava_mosaic",
+      "type": "disease",
+      "crop_rw": "imyumbati",
+      "crop_en": "cassava",
+      "name_rw": "Ububembe bw'imyumbati",
+      "name_en": "Cassava Mosaic Disease (CMD)",
+      "rw_alternatives": [],
+      "source_pages": "182-183",
+      "text": "a.  UBUBEMBE BW’IMYUMBATI ( IMFUNYARAZI CG GUSARA KW’IMYUMBATI)\nIndwara y’ububembe bw’ imyumbati iterwa na virusi.\nIndwara y’ububembe ku mababi\nIBIMENYETSO\n-     Iyi ndwara igitangira ikibabi kigaragaza amabara y’ umuhondo avanze n’\nicyatsi kibisi.\n-   Uko indwara irushaho gukara amababi ata ireme akihinahina, kandi akaba\nmatoya cyane;\n-    Iyo indwara ikabije umwumbati ukura nabi, ukagwingira amababi ntabe\nakigaragara uhereye ku mutwe w’umwumbati.\n-    Iyo uteye ingeri irwaye ntabwo ishora. Iyo ifashwe yarashoye ntabwo yera\nneza; umusaruro ugabanuka bitewe n’ ikigero yari igezemo n’ubukana\nbw’indwara.\nUburyo ikwirakwira\nGutera ingeri z’imyumbati zivuye ku giti kirwaye\nUdusazi duto tw’umweru nitwo dukwirakwiza iyi ndwara\nIbikoresho byifashishwa mu gutegura imbuto no gusarura\nUburyo bwo kuyirinda no Kuyirwanya\nGutera ubwoko bw’imyumbati bwihanganira indwara y’ ububembe.\nGutera  ingeri zitarwaye zavuye mu mirima yakurikiranywe  n‘ inzego\nzibishinzwe.\nGusura umurima w’imyumbati kenshi nibura rimwe mu kwezi cg mu mezi\natatu, iyabembye ikarandurwa.\nKurandura imyumbati yose irwaye.\nGukoresha  ibikoresho  bitakoreshejwe mu  mirima  irwaye  cyangwa\nbyacishijwe ku muriro mu gihe cy’iminota 2 cyangwa byogejwe muri JIK\n(750ml muri 15l z’amazi)."
+    },
+    {
+      "id": "cassava_brown_streak",
+      "type": "disease",
+      "crop_rw": "imyumbati",
+      "crop_en": "cassava",
+      "name_rw": "Kabore",
+      "name_en": "Cassava Brown Streak Disease (CBSD)",
+      "rw_alternatives": [],
+      "source_pages": "184-185",
+      "text": "b.  KABORE\nIndwara ya kabore iterwa na virusi\nIBIMENYETSO\nIyi ndwara igira ibimenyetso ku mababi, kuruti no kubijumba\nIbimenyetso ku mababi\n-   Amabara y’umuhondo agenda akurikiye udutsi duto\n-    Ibara ry’umuhondo rikwiriye ikibabi cyose hagati y’ udutsi, ariko tugasigara\nari icyatsi kibisi\n-   Amabara y’umuhondo atatanye hagati y’udutsi\n-    Uruhurirane rw’ibimenyetso byose byavuzwe haruguru ku kibabi kimwe\n-   Amababi agumana imiterere yayo ntabwo afunyarara nk’ayo ku burwayi\nbw’ububembe\nIbimenyetso ku giti\n-   Ku gice cy’igihimba kikiri gito, hazaho amabara ari hagati y’umukara n’ikigina\n-   Ku gice gikomeye hazaho ibibara by’ikigina (amagaragamba)\n-    Iyo indwara ifite ubukana bwinshi igiti cy’umwumbati kiruma;\nIbimenyetso ku bijumba by’myumbati\n-    Bitangirana n’ububore bumeze nk’akadomo k’ ikigina kagenda gakura kava\nku muzenguruko ahegereye ku gishishwa kinjira imbere ahagana ku muzi,\nububore bukamanuka bukurikiye uburebure bw’ikijumba\n-   Kabore itandukanye n’ ububore busanzwe bita gahuzu kuko ubwa Kabore\nbukomera kandi ntubunuka\n-   Imyumbati ita ireme ikanyunyuka ikagira ubuniga\nUburyo iyi ndwara ikwirakwira\n-    Gutera ingeri z’imyumbati zivuye ku giti kirwaye\n-   Udusazi duto tw’umweru nitwo dukwirakwiza iyi ndwara\n-    Ibikoresho byakoreshejwe mu murimaurwaye bigakoreshwa no mu murima\nmuzima bidakorewe isuku yabugenewe.\nUburyo bwo kuyirinda no kuyirwanya\nGutera ubwoko bw’imyumbati bwihanganira indwara ya Kabore.\nGutera  ingeri zitarwaye zavuye mu mirima yakurikiranywe  n‘ inzego\nzibishinzwe.\nGusura umurima w’imyumbati kenshi nibura rimwe mu kwezi cg mu mezi\natatu.\nGushyiraho akato kabuza abantu kwinjiza imyumbati ivuye mu duce\ntwagaragayemo Kabore.\nGukoresha  ibikoresho  bitakoreshejwe mu  mirima  irwaye  cyangwa\nbyacishijwe ku muriro mu gihe cy’iminota 2 cyangwa byogejwe muri JIK\n(750ml muri 15l z’amazi)."
+    },
+    {
+      "id": "cassava_mealybug",
+      "type": "pest",
+      "crop_rw": "imyumbati",
+      "crop_en": "cassava",
+      "name_rw": "Akamatirizi",
+      "name_en": "Cassava mealybug",
+      "rw_alternatives": [],
+      "source_pages": "186-187",
+      "text": "d.  AKAMATIRIZI\nIki cyonnyi cyagaragaye bwa mbere mu Rwanda ahagana muri Kanama 1984.\nImiterere y’ akamatirizi\nNi agakoko gafite ibara rijya gusa n’iroza ritwikiriwe n’agafu k’umweru, ariko\nhari nudusa numukara.\nGafite mm 2-3 z’uburebure\nAkamatirizi gakara cyane mu gihe cy’izuba ariko imbura iyo iguye karapfa\nUko dukwirakwira\nAkamatirizi gakwirakwizwa n’umuyaga no gutera ingeri zivuye mu murima\nurwaye.\nIBIMENYETSO\nUdusimba dukunda kwirundaniriza hamwe ku mababi akiri mato no ku\nmitwe yoroshye no kuruti cyane cyane mugihe cy’izuba ryinshi\nIbiti byafashwe biba bifite amababi ameze nk’ibihuru, bigakura gahoro,\ningingo zikaba ngufi kandi igiti kikagorama gihereye ahafashwe.\nUtumatirizi tugabanya umusarururo kugeza kuri 80% bitewe  n’ikigero\nimyumbati yari igezemo ifatwa.\nUburyo bwo kurwanya utumatirizi\nGuterera igihe\nGutera ingeri zitavuye mu murima urimo icyo cyonnyi.\nKwinika ingeri mu mazi ashyushye ku kigero cya 60°C mu gihe cy’iminota 20.\nKurandura ibiti by’imyumbati byarwaye\n11. Gusarura imyumbati\nGusarura bikorwa muburyo bubri, gusarura imbuto no gusarura ibijumba. Kubatubuzi\nb’imbuto, ingeri zisarurwa hagati y’amezi 8 kugeza 18; Ibijumba bisarurwa hagati\ny’amezi 10 kugeza kuri 18 bitewe n’ubwoko wahinze.\nIcyitonderwa:\n•   Imyumbati  yagaragayeho  kabore  isarurwa  itarengeje  amezi  12;  kandi\nntisarurwaho imbuto.\n•  Mu gusarura, wirinda gukomeretsa ikijumba,\n•  Mu gusarura, ushobora kwifashisha imashini cyangwa se amaboko, ariko\nukirinda kuyikomeretsa\n•   Uburyo bwiza bwo gukura imyumbati, byibura ugabanya  igiti cy umwumbati\nuvuye ku butaka nyuma ugashikuza buhoro buhoro    kugeza kuri (30cm-50cm)\nkugirango hirindwe kuyikomeretsa. Mu gukoresha ibindi bikoresho nk’isuka\ncyangwa se umuhoro bigomba kwitonderwa cyane cyane ko aribyo byangiza\numusaruro. Ni muri urworwego biba byiza gusarura imyumbati mu gihe ubutaka\nbuhehereye (mu gihe cy’imvura)."
+    },
+    {
+      "id": "tomato_late_blight",
+      "type": "disease",
+      "crop_rw": "inyanya",
+      "crop_en": "tomato",
+      "name_rw": "Kababu",
+      "name_en": "Tomato late blight",
+      "rw_alternatives": [],
+      "source_pages": "203-205",
+      "text": "(Kababu)         bwinshi,                                    • Isuku mu murima.       + Metalaxyl\n• Ikwirakwira vuba ikaba yakwangiza     • Kudatera ingemwe        (Ridomyl,\nigihingwa mugihe gito,                 hafi y’inyanya zikuze.       Victory,..).                                                                        gukoresha imiti\n• Iyi ndwara ifata ibice byose           • Kuvanaho ibisambo       irimo cuivre nka\nby’igihingwa. Ibimenyestso         kugirango urumuri      FUGURAN\nbigaragara munsi y’amababi        rubashe kwinjira mo.\nnkuruhumbu naho hejuru                                                 • (Vanga garama 50\n• Gutera umuti urimo       z’umuti muri litiro                  y’amababi bisa nkicyababutse.\nMancozeb (Dithane,      20 z’amazi)\nSafari-Zeb) cyangwa\nMancozeb +\nMetalaxyl (Ridomyl,\nVictory,..).\nIndwara            Iyi ndwara iterwa n’agahumyo          • Gusimburanya          Gutera imiti yica\ny’ibidomo      kitwa Alternaria solani.               ibihingwa bitari mu     uduhumyo nka\nku mababi     Ikagaragazwa n’ibidomo bisa        muryango umwe        Carbendazim,\nn’imbuto         n’ikigina birimo inziga ku mababi,    nyuma y’ibihembwe     Copper, Tryciclazole\n(Early Blight)   ku ruti no kumbuto aho inkondo        bitatu,                 (Beem),\nifatiye.Ikunda kuboneka mu bice      • Kwirinda ko umurima    Chlorothalonil,\nbishyuha kandi bifite ubuhehere      urekamo amazi,          Thiovit, Mancozeb\nbuke.                                                 (Vanga garama 50\n• Gukura mu murima                                                                               z’umuti muri litiro\nibisigazwa by’inyanya,                                                                 20 z’amazi)\n• Guha igihingwa\nifumbire ihagije.\nIbyiza ni ushyiramo\ninyongeramusaruro\nmu byiciro bitatu.\n2.                   • Iyi ndwara akenshi ituruka mu        • Kubahiriza            Nta muti uhari\nKirabiranya      butaka burwaye.                   isimburanya            uvurara ubu\niterwa na          • Irangwa n’uko igihingwa             bihingwa.               burwayi. Ni\nbagiteri           kirabirana kidahinduye ibara           • udakomeretsa imizi    ngombwa\ncyane nkaho cyatemwe mu mizi.    cyangwa amababi       kubwirinda.\n• Uruti rusohokamo umushongi     mu gihe cyo gutera,\nw’umweru usa n’amata iyo         gukuraho ibisambo,…\nurukase ukarushyira mu mazi.       • Guhinga mu butaka\nbwumutse.\n• Kurandura igihingwa\ncyafashwe ukimara\nkubona Ibimenyetso.\n3. Virusi        Ibimenyetso bya virusi ni ibi             • Kurwanya udukoko     Nta miti yihariye\nz’inyanya        bikurikira : kugwingira kw’igihinga,    dukwirakwiza ubu       yica virus.\n(Infunyarazi,    kwikunja kw’amababi, kuma ibice     burwayi.\nmozayike,)     by’amababi n’uruti, kubemba           • Gutera imbuto\nkw’amababi.                          itarwaye.\nIndwara ziterwa na virusi\n• Kudakomeretsa                        zikwirakwizwa mu nyanya\nigihingwa mu gihe                         n’imbuto zirwaye, isazi y’umweru\ncyo gutera, gukuraho                            thrips n’inda z’ibihingwa.\nibisambo,…\n4. Ububore        • Ububore buterwa n’ibura               • Kuhira witonze mu      -\nbwo mu         ry’umunyungugu wa kalisiyumu,     gihe cy’ubushyuhe\nndiba            bigaterwa cyane n’amazi make     humagaye cyane\ny’urubuto       aba ari mu butaka.                cyane mu cyiciro cyo\n(Blossom         • Mu bihe by’ubushyuhe cg igihe     kuzana urubuto.\nend rot)           hiriwe humagaye bakavomereza    • Gukoresha ifumbire\namazi menshi, bituma igihingwa     y’imborera ihagije.\nkidashobora gufata vuba              • Gushyira ishwagara\nkalisiyumu mubutaka.         mu butaka igihe ari\nngombwa.\n• Gusasira Ubutaka\nkugirango bugumane\nubuhehere.\nUrunyo         Ni ikinyugunyugu bita Tuta              • Gusimburanya          Guter imiti yica\nrw’amababi     absoluta, gitera amagi ku mababi     ibihingwa mu murima   udukoko nka\nn’imbuto        inyo zinjira mu mababi. Zitobora      hahingwa ibindi bitari   abamectin (ml 10\nn’imbuto z’inyanya zikinjiramo      mu muryango umwe    ml z’umuti muri\nimbere.                               n’inyanya nk’ibigoli,         litiro 20 z’amazi),\nibishyimbo,amashu,..    imidacloprid (ml\n• Gukuramo ibisambo    20 ml z’umuti muri\nn’inyanya zamaze           litiro 20 L z’amazi,)\ngufatwa bigatabwa,\n• Gukoresha imitego\nifata ibinyugunyugu\nmu murima no\nmunkengero zawo.\n5.Ibyonnyi   Ubu  busimba  bukunze gufata     • Gukikiza ibigori         Guter    imiti   yica\n(Inda,Isazi   cyane cyane amababi n’uruti bikiri    umurima w’inyanya     udukoko       nka\ny’umweru na    bito, indabo n’amababi.             kuko aryohera cyane    abamectin  (ml 10\nTiripusi)        Inda na tiripusibikwirakwiza virusi    agakurura inda zikava   ml   z’umuti   muri\nkubihingwa.                      ku nyanya.                    litiro  20  z’amazi),\n• Kubungabunga         Cypermethrin   (ml\ninshuti z’abahinzi      20 ml z’umuti muri\n(udukoko turya inda.       litiro 20 L z’amazi,\nInda        amasazi y’umweru  Tiripusi        Urugero: udusurira,      Profenofos      +\nurutambara,…)          Cypemethrine   (ml\n20 ml z’umuti muri\n• Kwirinda guhora                                                                                                              litiro 20 L z’amazi\nukoresha ubwoko\nbw’umuti umwe kuko\ninda ziwumenyere\nntizipfe ahubwo\nzikororoka vuba.\n• Gukoresha imitego\ny’ibara ry’umuhondo\nizifata."
+    }
+  ]
+}

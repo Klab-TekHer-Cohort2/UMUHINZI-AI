@@ -19,6 +19,7 @@ RECORDING_URL = "https://recordings.example.test/call-1.wav"
 @pytest.fixture
 def voice_db(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DB_FILE", tmp_path / "voice-test.db")
+    monkeypatch.setattr(config, "TTS_BACKEND", "mock")
     monkeypatch.setattr(config, "OUTBREAK_THRESHOLD", 3)
     monkeypatch.setattr(config, "OUTBREAK_WINDOW_DAYS", 7)
     storage.init_db()
@@ -76,7 +77,7 @@ def test_pest_menu_creates_report(voice_db):
     result = post(dtmfDigits="4")
 
     assert "<Say>" in result.text
-    assert "Kura ibihingwa" in result.text or "Kura" in result.text
+    assert "Twahisemo: Isazi y'ibishyimbo, ku ibishyimbo" in result.text
     assert "<Hangup" in result.text
 
     reports = storage.list_recent_diagnoses()
@@ -135,7 +136,7 @@ def test_recording_is_transcribed_and_diagnosed(voice_db, monkeypatch, caplog):
     assert calls["audio"] == b"fake-wav-bytes"
     assert calls["kwargs"]["filename"] == "recording.wav"
     assert "<Say>" in result.text
-    assert "Inyo y'ibigori" in result.text
+    assert "Twahisemo: Nkongwa idasanzwe, ku ibigori" in result.text
     assert "<Hangup" in result.text
 
     reports = storage.list_recent_diagnoses()

@@ -44,3 +44,11 @@ Thumbs.db
 # --- Logs / uploads ---
 *.log
 app/data/uploads/
+Data/recordings/
+Data/draft_cache.json
+data/recordings/
+data/draft_cache.json
+Data/tts_cache/
+Data/tts_probe/
+Data/kinyaflex_model/
+docs/sources/*.pdf

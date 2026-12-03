@@ -1,0 +1,339 @@
+{
+  "_meta": {
+    "version": 1,
+    "created": "2026-12-03",
+    "rule": "Products and doses are copied as written in the extract. App may speak a product only after a person checks the cited page against the PDF and fills verified_by, and rwanda_registered is true or confirmed by the sector agronomist."
+  },
+  "cards": [
+    {
+      "id": "fall_armyworm",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Nkongwa idasanzwe",
+      "name_en": "Fall armyworm",
+      "scientific_name": "Spodoptera frugiperda",
+      "pages": "114-115",
+      "recognise_en": [
+        "Inverted 'Y' on the head",
+        "Black hairs; wide back stripe with dark stripes beside it",
+        "4 black spots forming a square on the rear segment"
+      ],
+      "symptoms_en": [
+        "Young larvae scrape leaves leaving 'window-pane' marks",
+        "Older larvae chew large holes and cut the whorl (umwumba)",
+        "Wet, sawdust-like droppings"
+      ],
+      "cultural_en": [
+        "Deep ploughing to expose pupae",
+        "Proper fertilisation and irrigation",
+        "Crop rotation",
+        "Handpick larvae"
+      ],
+      "chemical_options": [
+        {
+          "active_ingredient": "Cypermethrin 4% + Profenofos 40%",
+          "dose_as_written": "1-2 ml per litre",
+          "how": "spray into the whorl",
+          "source_page": "114-115",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "Lambda-cyhalothrin 50 g/L",
+          "dose_as_written": "1-2 ml per litre",
+          "how": "spray into the whorl",
+          "source_page": "114-115",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "Pyrethrum 5% EWC",
+          "dose_as_written": "8 ml per litre",
+          "how": "spray into the whorl",
+          "source_page": "114-115",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "Acetamiprid 20 g/L + Lambda-cyhalothrin 16 g/L",
+          "dose_as_written": "4-6 ml per litre",
+          "how": "spray into the whorl",
+          "source_page": "114-115",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "not_in_this_source": [
+        "soap-water spray (FAO only, limited proof)",
+        "waiting days before harvest",
+        "how many days between sprays"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.114-115, checked by Joy"
+    },
+    {
+      "id": "maize_stalk_borer",
+      "crop_rw": "ibigori",
+      "crop_en": "maize",
+      "name_rw": "Nkongwa",
+      "name_en": "African maize stalk borer",
+      "scientific_name": "Busseola fusca",
+      "pages": "113-114",
+      "symptoms_en": [
+        "Larvae make holes in leaves",
+        "Bore into stems leaving sawdust-like droppings",
+        "Tunnels inside the stalk cause breakage"
+      ],
+      "cultural_en": [
+        "Crop rotation",
+        "Organic manure",
+        "Regular scouting",
+        "Intercrop with Napier grass (urubingo) or Desmodium",
+        "Bury or feed the stover after harvest"
+      ],
+      "action_threshold_en": "If infestation is above 10%, spray.",
+      "chemical_options": [
+        {
+          "active_ingredient": "Lambda-cyhalothrin",
+          "dose_as_written": null,
+          "how": "spray when infestation >10%",
+          "source_page": "113-114",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null,
+          "dose_in_source": false
+        },
+        {
+          "active_ingredient": "Cypermethrin + Profenofos (Roket)",
+          "dose_as_written": "15 ml in 15 L of water",
+          "how": "spray when infestation >10%",
+          "source_page": "113-114",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "not_in_this_source": [
+        "waiting days before harvest"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.113-114, checked by Joy"
+    },
+    {
+      "id": "bean_fly",
+      "crop_rw": "ibishyimbo",
+      "crop_en": "beans",
+      "name_rw": "Isazi y'ibishyimbo",
+      "name_en": "Bean stem maggot (bean fly)",
+      "scientific_name": "Melanagromyza phaseoli",
+      "pages": "144-145",
+      "symptoms_en": [
+        "Attacks the stem at soil level (umunigo)",
+        "Yellowing and poor growth"
+      ],
+      "cultural_en": [
+        "Hill up early (gusukira)",
+        "Rotate crops, do not plant after legumes"
+      ],
+      "chemical_options": [
+        {
+          "active_ingredient": "Imidacloprid",
+          "dose_as_written": "1 ml per litre",
+          "how": "spray",
+          "source_page": "144-145",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "not_in_this_source": [
+        "waiting days before harvest",
+        "timing of spray"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.144-145, checked by Joy",
+      "as_written_in_source": "Malanagromyza phaseoli"
+    },
+    {
+      "id": "banana_xanthomonas_wilt",
+      "crop_rw": "urutoki",
+      "crop_en": "banana",
+      "name_rw": "Kirabiranya",
+      "name_en": "Banana Xanthomonas Wilt (BXW)",
+      "pages": "159-160",
+      "symptoms_en": [
+        "Leaves wilt and turn yellow or scorched",
+        "Yellow bacterial ooze when cutting the pseudostem, corm or male bud",
+        "Fruit ripens early and unevenly with brown inside",
+        "Male bud dries"
+      ],
+      "cultural_en": [
+        "Break off the male bud with a forked stick right after the last hand forms",
+        "Disinfect tools",
+        "Uproot, chop and bury infected plants",
+        "Leave the plot fallow for 6 months"
+      ],
+      "chemical_options": [],
+      "not_in_this_source": [
+        "any chemical (none given)"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.159-160, checked by Joy"
+    },
+    {
+      "id": "potato_late_blight",
+      "crop_rw": "ibirayi",
+      "crop_en": "potato",
+      "name_rw": "Indwara y'imvura (Mildiou)",
+      "name_en": "Potato late blight",
+      "scientific_name": "Phytophthora infestans",
+      "pages": "171-172",
+      "symptoms_en": [
+        "Water-soaked dark lesions on leaves and stems",
+        "White mould under leaves in wet weather",
+        "Scorched look"
+      ],
+      "cultural_en": [
+        "Plant resistant varieties (the text names Cruza and Kinigi)"
+      ],
+      "chemical_options": [
+        {
+          "active_ingredient": "Ridomil",
+          "dose_as_written": "50 g in 20 L of water",
+          "how": "twice, 7 days apart, after emergence",
+          "source_page": "171-172",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "Dithane",
+          "dose_as_written": "50 g in 20 L of water",
+          "how": "weekly, after the two Ridomil sprays",
+          "source_page": "171-172",
+          "rwanda_registered": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null,
+          "name_as_written": "Ditane",
+          "name_to_confirm": "Dithane, confirm the spelling on the pack with an agro-dealer"
+        }
+      ],
+      "not_in_this_source": [
+        "waiting days before harvest"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.171-172, checked by Joy",
+      "as_written_in_source": "Phytophtora infestans"
+    },
+    {
+      "id": "cassava_mosaic",
+      "crop_rw": "imyumbati",
+      "crop_en": "cassava",
+      "name_rw": "Ububembe bw'imyumbati",
+      "name_en": "Cassava Mosaic Disease (CMD)",
+      "pages": "180, 182-183",
+      "symptoms_en": [
+        "Yellow-green mosaic and distorted leaves",
+        "Severe leaf curling and narrowing"
+      ],
+      "cultural_en": [
+        "Plant resistant varieties (the text names NASE 14 and NAROCASS 1)",
+        "Use clean cuttings",
+        "Uproot infected plants (roguing)",
+        "Sterilise tools: fire for 2 minutes, or JIK bleach 750 ml in 15 L of water"
+      ],
+      "spread_en": "Spread by whiteflies and infected cuttings.",
+      "chemical_options": [],
+      "not_in_this_source": [
+        "any chemical (none given)"
+      ],
+      "source_title": "RAB/MINAGRI Agenda Agricole 2023",
+      "source_url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Policies_and_strategies/Agenda_Agricole_2023.pdf",
+      "status": "found_in_source",
+      "review_status": "draft",
+      "rw_advice_sentences": null,
+      "rw_note": "Kinyarwanda spoken sentences to be written by Grace and checked by an agronomist. Only the names above come from the document.",
+      "safety_en": [
+        "Wear gloves, mask and long clothes",
+        "Do not spray in wind or midday sun",
+        "Keep children and animals away",
+        "Never reuse chemical containers",
+        "Buy only from a licensed agro-dealer and ask the sector agronomist for the dose and waiting days"
+      ],
+      "verified_by": "RAB Agenda Agricole 2023, p.180, 182-183, checked by Joy"
+    }
+  ]
+}

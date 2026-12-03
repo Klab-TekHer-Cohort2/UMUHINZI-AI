@@ -23,12 +23,26 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 # Formats Sunbird documents as supported.
-SUPPORTED_EXTENSIONS = {".wav", ".mp3", ".ogg", ".m4a", ".aac", ".flac", ".webm"}
+SUPPORTED_EXTENSIONS = {
+    ".wav",
+    ".mp3",
+    ".ogg",
+    ".opus",
+    ".m4a",
+    ".aac",
+    ".flac",
+    ".webm",
+}
+
+# Formats accepted by the local ASR dataset/evaluation pipeline. All of these
+# are converted to 16 kHz mono WAV before transcription.
+ASR_INPUT_EXTENSIONS = {".m4a", ".mp3", ".ogg", ".opus", ".wav"}
 
 CONTENT_TYPE_BY_EXTENSION = {
     ".wav": "audio/wav",
     ".mp3": "audio/mpeg",
     ".ogg": "audio/ogg",
+    ".opus": "audio/ogg",
     ".m4a": "audio/mp4",
     ".aac": "audio/aac",
     ".flac": "audio/flac",
@@ -43,6 +57,7 @@ EXTENSION_BY_CONTENT_TYPE = {
     "audio/mpeg": ".mp3",
     "audio/mp3": ".mp3",
     "audio/ogg": ".ogg",
+    "audio/opus": ".opus",
     "audio/mp4": ".m4a",
     "audio/x-m4a": ".m4a",
     "audio/aac": ".aac",
@@ -96,6 +111,9 @@ def _convert_to_wav(data: bytes, source_extension: str) -> bytes | None:
 
         command = [
             ffmpeg,
+            "-hide_banner",
+            "-loglevel",
+            "error",
             "-y",
             "-i",
             str(source),
@@ -103,6 +121,8 @@ def _convert_to_wav(data: bytes, source_extension: str) -> bytes | None:
             "1",
             "-ar",
             "16000",
+            "-c:a",
+            "pcm_s16le",
             str(target),
         ]
         try:
@@ -167,12 +187,23 @@ def prepare_wav_16k_mono(
     filename: str | None = None,
     content_type: str | None = None,
 ) -> PreparedAudio:
-    """Return mono 16 kHz WAV bytes required by local ASR models."""
+    """Convert m4a/mp3/ogg/opus/wav bytes to 16 kHz mono WAV.
+
+    A source that is already a 16 kHz mono WAV is returned unchanged. Anything
+    else in `ASR_INPUT_EXTENSIONS` is converted with ffmpeg and clearly rejected
+    if ffmpeg is unavailable.
+    """
+    source_extension = _guess_extension(filename, content_type)
+    if source_extension not in ASR_INPUT_EXTENSIONS:
+        raise RuntimeError(
+            f"Unsupported audio format {source_extension}; expected one of "
+            + ", ".join(sorted(ASR_INPUT_EXTENSIONS))
+        )
+
     prepared = prepare_audio(data, filename=filename, content_type=content_type)
     if _is_wav_16k_mono(prepared.data):
         return prepared
 
-    source_extension = Path(prepared.filename).suffix or ".wav"
     converted = _convert_to_wav(prepared.data, source_extension)
     if converted is None:
         raise RuntimeError("Could not convert audio to 16 kHz mono WAV; ffmpeg is required")

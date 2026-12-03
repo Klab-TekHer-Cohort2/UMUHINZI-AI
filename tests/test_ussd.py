@@ -65,8 +65,8 @@ def test_full_session_with_numbered_symptom_saves_hashed_report(ussd_db):
 
     assert all(reply.startswith("CON ") for reply in replies[:-1])
     assert replies[-1].startswith("END ")
-    assert "Twahisemo" not in replies[-1]  # short USSD wording is used
-    assert "Kura udukoko" in replies[-1]
+    assert "Twahisemo: Nkongwa idasanzwe, ku ibigori" in replies[-1]
+    assert "Icyiciro" not in replies[-1]
 
     reports = storage.list_recent_diagnoses()
     assert len(reports) == 1
@@ -92,6 +92,8 @@ def test_full_session_with_typed_symptom(ussd_db):
     )
 
     assert replies[-1].startswith("END ")
+    assert "Twahisemo: Isazi y'ibishyimbo, ku ibishyimbo" in replies[-1]
+    assert "Icyiciro" not in replies[-1]
     assert storage.list_recent_diagnoses()[0]["pest_id"] == "bean_fly"
 
 

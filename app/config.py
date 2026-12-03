@@ -26,6 +26,14 @@ def _int(name: str, default: int) -> int:
         return default
 
 
+def _float(name: str, default: float) -> float:
+    """Read a float environment variable, falling back to a default."""
+    try:
+        return float(os.getenv(name, str(default)))
+    except (TypeError, ValueError):
+        return default
+
+
 # --- Africa's Talking (telephony / SMS) ---
 AT_USERNAME = os.getenv("AT_USERNAME", "sandbox")
 AT_API_KEY = os.getenv("AT_API_KEY", "").strip()
@@ -44,11 +52,14 @@ if not DB_FILE.is_absolute():
     DB_FILE = BASE_DIR / DB_FILE
 
 # --- ASR / TTS backends ---
-# `mock` is the safe default for both. Set ASR_BACKEND=sunbird/nvidia and/or
-# TTS_BACKEND=sunbird in `.env` to use real Kinyarwanda speech services.
+# `mock` is the safe ASR default. TTS defaults to the free local Meta MMS model;
+# set TTS_BACKEND=sunbird, kinyaflex or mock in `.env` to override it.
 ASR_BACKEND = os.getenv("ASR_BACKEND", "mock").strip().lower()
+if ASR_BACKEND not in {"mock", "sunbird", "nvidia"}:
+    ASR_BACKEND = "mock"
 ASR_FALLBACK = os.getenv("ASR_FALLBACK", "sunbird").strip().lower()
-TTS_BACKEND = os.getenv("TTS_BACKEND", "mock").strip().lower()
+TTS_BACKEND = os.getenv("TTS_BACKEND", "mms").strip().lower() or "mms"
+TTS_FALLBACK = os.getenv("TTS_FALLBACK", "sunbird").strip().lower() or "sunbird"
 
 DEFAULT_NVIDIA_ASR_MODEL = "nvidia/stt_rw_conformer_transducer_large"
 NVIDIA_ASR_MODEL = os.getenv("NVIDIA_ASR_MODEL", DEFAULT_NVIDIA_ASR_MODEL).strip()
@@ -62,9 +73,54 @@ SUNBIRD_STT_URL = os.getenv(
 SUNBIRD_TTS_URL = os.getenv(
     "SUNBIRD_TTS_URL", "https://api.sunbird.ai/tasks/audio/speech"
 ).strip()
-# Optional speaker name/tag; when empty Sunbird picks a voice for the language.
 SUNBIRD_TTS_VOICE = os.getenv("SUNBIRD_TTS_VOICE", "").strip()
+TTS_LANGUAGE = os.getenv("TTS_LANGUAGE", "kin").strip() or "kin"
+TTS_VOICE = (
+    os.getenv("TTS_VOICE", "Keza").strip() or SUNBIRD_TTS_VOICE or "Keza"
+)
+TTS_TEMPERATURE = _float("TTS_TEMPERATURE", 0.5)
 SUNBIRD_TIMEOUT_SECONDS = _int("SUNBIRD_TIMEOUT_SECONDS", 45)
+
+# --- Local Meta MMS-TTS ---
+MMS_TTS_MODEL = os.getenv("MMS_TTS_MODEL", "facebook/mms-tts-kin").strip()
+TTS_CACHE_DIR = Path(
+    os.getenv("TTS_CACHE_DIR", str(BASE_DIR / "Data" / "tts_cache"))
+)
+if not TTS_CACHE_DIR.is_absolute():
+    TTS_CACHE_DIR = BASE_DIR / TTS_CACHE_DIR
+TTS_CACHE_ENABLED = os.getenv("TTS_CACHE_ENABLED", "1").strip().lower() in {
+    "1",
+    "true",
+    "yes",
+    "on",
+}
+
+# --- Kinya Flex TTS (C4IR Rwanda / KiNLP, CC-BY-4.0) ---
+# Optional local model. The ~1.1 GB checkpoint is downloaded once with
+# huggingface_hub and reused from Data/kinyaflex_model/.
+KINYAFLEX_REPO_ID = os.getenv(
+    "KINYAFLEX_REPO_ID", "C4IR-RW/kinya-flex-tts"
+).strip()
+KINYAFLEX_CHECKPOINT_FILENAME = os.getenv(
+    "KINYAFLEX_CHECKPOINT_FILENAME", "kinya_flex_tts_base_trained.pt"
+).strip()
+KINYAFLEX_CHECKPOINT = os.getenv("KINYAFLEX_CHECKPOINT", "").strip()
+KINYAFLEX_MODEL_DIR = Path(
+    os.getenv("KINYAFLEX_MODEL_DIR", str(BASE_DIR / "Data" / "kinyaflex_model"))
+)
+if not KINYAFLEX_MODEL_DIR.is_absolute():
+    KINYAFLEX_MODEL_DIR = BASE_DIR / KINYAFLEX_MODEL_DIR
+# 0 = female 1, 1 = female 2, 2 = male.
+KINYAFLEX_SPEAKER = _int("KINYAFLEX_SPEAKER", 0)
+KINYAFLEX_DEVICE = os.getenv("KINYAFLEX_DEVICE", "auto").strip().lower() or "auto"
+
+
+def kinyaflex_checkpoint_path() -> Path:
+    """Return the configured local checkpoint path (downloaded on first use)."""
+    if KINYAFLEX_CHECKPOINT:
+        path = Path(KINYAFLEX_CHECKPOINT)
+        return path if path.is_absolute() else BASE_DIR / path
+    return KINYAFLEX_MODEL_DIR / KINYAFLEX_CHECKPOINT_FILENAME
 
 
 def africastalking_is_configured() -> bool:

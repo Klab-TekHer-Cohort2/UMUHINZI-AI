@@ -17,4 +17,4 @@ def test_dashboard_loads_without_exceptions():
 
     assert len(app.exception) == 0
     assert app.title[0].value == "Umuhinzi AI"
-    assert len(app.tabs) == 2
+    assert len(app.tabs) == 3

@@ -2,11 +2,276 @@
   "_meta": {
     "review_note": "RW-CHECK: All Kinyarwanda pest names, symptoms, treatment and prevention text below should be reviewed by a native Kinyarwanda speaker / agronomist before production use. English is the reference translation.",
     "rw_review_required": true,
-    "version": 1
+    "version": 2
+  },
+  "categories": {
+    "chewing_insect": {
+      "name_rw": "Iyonnyi zirya amababi",
+      "name_en": "Chewing insects",
+      "advice": {
+        "rw": "Reba udukoko n'imyobo ku mababi, ukure ibihingwa byangiritse cyane; ubaze umujyanama w'ubuhinzi.",
+        "en": "Look for insects and holes in leaves, remove badly damaged plants, and ask an agricultural extension worker."
+      },
+      "how_to_recognise": [
+        "category.chewing_insect.recognise.1",
+        "category.chewing_insect.recognise.2",
+        "category.chewing_insect.recognise.3"
+      ],
+      "damage": "category.chewing_insect.damage",
+      "act_when": "category.chewing_insect.act_when",
+      "steps": {
+        "cultural": ["category.chewing_insect.step.cultural"],
+        "home_methods": ["category.chewing_insect.step.home.1"],
+        "biological": ["category.chewing_insect.step.biological"],
+        "chemical_last_resort": ["category.chewing_insect.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://openknowledge.fao.org/server/api/core/bitstreams/64c9d3bd-c706-427d-b6ac-be965fb02cf1/content",
+        "https://www.cabi.org/wp-content/uploads/FAW-pocket-guide.pdf"
+      ]
+    },
+    "sucking_insect": {
+      "name_rw": "Iyonnyi zitsa ibimera",
+      "name_en": "Sucking insects",
+      "advice": {
+        "rw": "Reba munsi y'amababi hakaba udukoko duto; ukure ibihingwa byanduye, ubaze umujyanama w'ubuhinzi.",
+        "en": "Check the undersides of leaves for tiny insects, remove infected plants, and ask an agricultural extension worker."
+      },
+      "how_to_recognise": [
+        "category.sucking_insect.recognise.1",
+        "category.sucking_insect.recognise.2",
+        "category.sucking_insect.recognise.3"
+      ],
+      "damage": "category.sucking_insect.damage",
+      "act_when": "category.sucking_insect.act_when",
+      "steps": {
+        "cultural": ["category.sucking_insect.step.cultural"],
+        "home_methods": ["category.sucking_insect.step.home.1"],
+        "biological": ["category.sucking_insect.step.biological"],
+        "chemical_last_resort": ["category.sucking_insect.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20177801288",
+        "https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.33002"
+      ]
+    },
+    "fungal_disease": {
+      "name_rw": "Indwara y'ibihumyo",
+      "name_en": "Fungal disease",
+      "advice": {
+        "rw": "Kura amababi yanduye, tera ibihingwa ku ntera ikwiye kugira ngo umwuka unyure; ubaze umujyanama w'ubuhinzi.",
+        "en": "Remove diseased leaves, space plants for air flow, and ask an agricultural extension worker for advice."
+      },
+      "how_to_recognise": [
+        "category.fungal_disease.recognise.1",
+        "category.fungal_disease.recognise.2",
+        "category.fungal_disease.recognise.3"
+      ],
+      "damage": "category.fungal_disease.damage",
+      "act_when": "category.fungal_disease.act_when",
+      "steps": {
+        "cultural": ["category.fungal_disease.step.cultural"],
+        "home_methods": ["category.fungal_disease.step.home.1"],
+        "biological": ["category.fungal_disease.step.biological"],
+        "chemical_last_resort": ["category.fungal_disease.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://factsheetadmin.plantwise.org/Uploads/PDFs/20127801767.pdf",
+        "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20147800318"
+      ]
+    },
+    "bacterial_disease": {
+      "name_rw": "Indwara ya bagiteri",
+      "name_en": "Bacterial disease",
+      "advice": {
+        "rw": "Kura igihingwa cyanduye kure y'umurima, usukure ibikoresho; ubaze umujyanama w'ubuhinzi vuba.",
+        "en": "Remove infected plants away from the field, clean your tools, and contact an agricultural extension worker quickly."
+      },
+      "how_to_recognise": [
+        "category.bacterial_disease.recognise.1",
+        "category.bacterial_disease.recognise.2",
+        "category.bacterial_disease.recognise.3"
+      ],
+      "damage": "category.bacterial_disease.damage",
+      "act_when": "category.bacterial_disease.act_when",
+      "steps": {
+        "cultural": ["category.bacterial_disease.step.cultural"],
+        "home_methods": ["category.bacterial_disease.step.home.1"],
+        "biological": ["category.bacterial_disease.step.biological"],
+        "chemical_last_resort": ["category.bacterial_disease.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://www.fao.org/newsroom/detail/Battling-a-banana-killer-in-East-Africa/en",
+        "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/caribbeantr4/02BananaDiseases.pdf"
+      ]
+    },
+    "viral_disease": {
+      "name_rw": "Indwara ya virusi",
+      "name_en": "Viral disease",
+      "advice": {
+        "rw": "Koresha imbuto zizewe, ukure ibihingwa birwaye; ubaze umujyanama w'ubuhinzi.",
+        "en": "Use certified planting material, remove infected plants, and ask an agricultural extension worker."
+      },
+      "how_to_recognise": [
+        "category.viral_disease.recognise.1",
+        "category.viral_disease.recognise.2",
+        "category.viral_disease.recognise.3"
+      ],
+      "damage": "category.viral_disease.damage",
+      "act_when": "category.viral_disease.act_when",
+      "steps": {
+        "cultural": ["category.viral_disease.step.cultural"],
+        "home_methods": ["category.viral_disease.step.home.1"],
+        "biological": ["category.viral_disease.step.biological"],
+        "chemical_last_resort": ["category.viral_disease.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://plantwiseplusknowledgebank.org/doi/pdf/10.1079/pwkb.20127801773?download=true",
+        "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20203114203"
+      ]
+    },
+    "nutrient_or_soil": {
+      "name_rw": "Ikibazo cy'ubutaka n'ifumbire",
+      "name_en": "Nutrient or soil problem",
+      "advice": {
+        "rw": "Gerageza amazi n'ifumbire bikwiye, ubaze umujyanama w'ubuhinzi kugira ngo akenye ubutaka.",
+        "en": "Check water and fertility, and ask an agricultural extension worker to advise on soil testing."
+      },
+      "how_to_recognise": [
+        "category.nutrient_or_soil.recognise.1",
+        "category.nutrient_or_soil.recognise.2",
+        "category.nutrient_or_soil.recognise.3"
+      ],
+      "damage": "category.nutrient_or_soil.damage",
+      "act_when": "category.nutrient_or_soil.act_when",
+      "steps": {
+        "cultural": ["category.nutrient_or_soil.step.cultural"],
+        "home_methods": ["category.nutrient_or_soil.step.home.1"],
+        "biological": ["category.nutrient_or_soil.step.biological"],
+        "chemical_last_resort": ["category.nutrient_or_soil.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://www.fao.org/soils-portal/en/"
+      ]
+    },
+    "water_or_weather": {
+      "name_rw": "Ikibazo cy'amazi n'ikirere",
+      "name_en": "Water or weather problem",
+      "advice": {
+        "rw": "Kurikirana amazi, izuba n'umuyaga; ukure ibimera byangiritse, ubaze umujyanama w'ubuhinzi.",
+        "en": "Check water, heat and wind damage, remove badly damaged plants, and ask an agricultural extension worker."
+      },
+      "how_to_recognise": [
+        "category.water_or_weather.recognise.1",
+        "category.water_or_weather.recognise.2",
+        "category.water_or_weather.recognise.3"
+      ],
+      "damage": "category.water_or_weather.damage",
+      "act_when": "category.water_or_weather.act_when",
+      "steps": {
+        "cultural": ["category.water_or_weather.step.cultural"],
+        "home_methods": ["category.water_or_weather.step.home.1"],
+        "biological": ["category.water_or_weather.step.biological"],
+        "chemical_last_resort": ["category.water_or_weather.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://www.fao.org/water/en/"
+      ]
+    },
+    "unknown": {
+      "name_rw": "Ikimenyetso kitamenyekanye",
+      "name_en": "Unknown problem",
+      "advice": {
+        "rw": "Subiramo usobanure ikihingwa n'ikimenyetso; ubaze umujyanama w'ubuhinzi.",
+        "en": "Please repeat the crop and the symptom, or ask an agricultural extension worker."
+      },
+      "how_to_recognise": [
+        "category.unknown.recognise.1",
+        "category.unknown.recognise.2",
+        "category.unknown.recognise.3"
+      ],
+      "damage": "category.unknown.damage",
+      "act_when": "category.unknown.act_when",
+      "steps": {
+        "cultural": ["category.unknown.step.cultural"],
+        "home_methods": ["category.unknown.step.home.1"],
+        "biological": ["category.unknown.step.biological"],
+        "chemical_last_resort": ["category.unknown.step.chemical"]
+      },
+      "safety": [],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": []
+    }
   },
   "pests": [
     {
       "id": "fall_armyworm",
+      "category": "chewing_insect",
       "name_rw": "Inyo y'ibigori (Fall Armyworm)",
       "name_en": "Fall Armyworm",
       "crops": {
@@ -60,10 +325,69 @@
           "Scout the field every day for egg masses and caterpillars.",
           "Use certified seed and plant at the right time."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.fall_armyworm.recognise.1",
+        "pest.fall_armyworm.recognise.2",
+        "pest.fall_armyworm.recognise.3"
+      ],
+      "damage": "pest.fall_armyworm.damage",
+      "act_when": "pest.fall_armyworm.act_when",
+      "steps": {
+        "cultural": ["pest.fall_armyworm.step.cultural"],
+        "home_methods": [
+          "pest.fall_armyworm.step.home.1",
+          "pest.fall_armyworm.step.home.2",
+          "pest.fall_armyworm.step.home.3",
+          "pest.fall_armyworm.step.home.4"
+        ],
+        "biological": ["pest.fall_armyworm.step.biological"],
+        "chemical_last_resort": ["pest.fall_armyworm.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [
+        {
+          "active_ingredient": "emamectin benzoate",
+          "example_use": "Whorl-directed foliar spray when fall armyworm larvae are small (FAO integrated FAW list).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "chlorantraniliprole",
+          "example_use": "Whorl-directed foliar spray when fall armyworm larvae are small (FAO integrated FAW list).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "indoxacarb",
+          "example_use": "Foliar spray for fall armyworm larvae (FAO integrated FAW list).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "sources": [
+        "https://openknowledge.fao.org/server/api/core/bitstreams/64c9d3bd-c706-427d-b6ac-be965fb02cf1/content",
+        "https://www.cabi.org/wp-content/uploads/FAW-pocket-guide.pdf",
+        "https://openknowledge.fao.org/server/api/core/bitstreams/b05c8901-0886-42db-8f4f-df2bdf761047/content"
+      ]
     },
     {
       "id": "maize_stalk_borer",
+      "category": "chewing_insect",
       "name_rw": "Inyo y'umushyitsi w'ibigori (Maize Stalk Borer)",
       "name_en": "Maize Stalk Borer",
       "crops": {
@@ -114,10 +438,59 @@
           "Plant at the right time and use certified seed.",
           "Rotate crops in the field every season."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.maize_stalk_borer.recognise.1",
+        "pest.maize_stalk_borer.recognise.2",
+        "pest.maize_stalk_borer.recognise.3"
+      ],
+      "damage": "pest.maize_stalk_borer.damage",
+      "act_when": "pest.maize_stalk_borer.act_when",
+      "steps": {
+        "cultural": ["pest.maize_stalk_borer.step.cultural"],
+        "home_methods": [
+          "pest.maize_stalk_borer.step.home.1",
+          "pest.maize_stalk_borer.step.home.2"
+        ],
+        "biological": ["pest.maize_stalk_borer.step.biological"],
+        "chemical_last_resort": ["pest.maize_stalk_borer.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [
+        {
+          "active_ingredient": "cypermethrin",
+          "example_use": "Whorl or stem-directed spray at the early larval stage (Plantwise).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "deltamethrin",
+          "example_use": "Whorl or stem-directed spray at the early larval stage (Plantwise).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "sources": [
+        "https://plantwiseplusknowledgebank.org/doi/10.1079/pwkb.20147800314",
+        "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20203075710",
+        "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20137804340"
+      ]
     },
     {
       "id": "cassava_mosaic",
+      "category": "viral_disease",
       "name_rw": "Indwara ya Mosaic y'imyumbati (Cassava Mosaic Disease)",
       "name_en": "Cassava Mosaic Disease",
       "crops": {
@@ -167,10 +540,38 @@
           "Rogue out infected plants as soon as you see them.",
           "Control whiteflies that spread the disease."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.cassava_mosaic.recognise.1",
+        "pest.cassava_mosaic.recognise.2",
+        "pest.cassava_mosaic.recognise.3"
+      ],
+      "damage": "pest.cassava_mosaic.damage",
+      "act_when": "pest.cassava_mosaic.act_when",
+      "steps": {
+        "cultural": ["pest.cassava_mosaic.step.cultural"],
+        "home_methods": ["pest.cassava_mosaic.step.home.1"],
+        "biological": ["pest.cassava_mosaic.step.biological"],
+        "chemical_last_resort": ["pest.cassava_mosaic.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://plantwiseplusknowledgebank.org/doi/pdf/10.1079/pwkb.20127801773?download=true",
+        "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20203114203"
+      ]
     },
     {
       "id": "bean_fly",
+      "category": "chewing_insect",
       "name_rw": "Isazi y'ibishyimbo (Bean Fly)",
       "name_en": "Bean Fly",
       "crops": {
@@ -221,10 +622,50 @@
           "Rotate crops in the field every season.",
           "Use certified seed and correct spacing."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.bean_fly.recognise.1",
+        "pest.bean_fly.recognise.2",
+        "pest.bean_fly.recognise.3"
+      ],
+      "damage": "pest.bean_fly.damage",
+      "act_when": "pest.bean_fly.act_when",
+      "steps": {
+        "cultural": ["pest.bean_fly.step.cultural"],
+        "home_methods": [
+          "pest.bean_fly.step.home.1",
+          "pest.bean_fly.step.home.2"
+        ],
+        "biological": ["pest.bean_fly.step.biological"],
+        "chemical_last_resort": ["pest.bean_fly.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [
+        {
+          "active_ingredient": "dimethoate",
+          "example_use": "Seed or foliar treatment against bean fly (Plantwise).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "sources": [
+        "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20177801288",
+        "https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.33002"
+      ]
     },
     {
       "id": "banana_bacterial_wilt",
+      "category": "bacterial_disease",
       "name_rw": "Indwara y'igitoke (Banana Bacterial Wilt)",
       "name_en": "Banana Bacterial Wilt",
       "crops": {
@@ -274,10 +715,38 @@
           "Clean tools before moving to another field.",
           "Remove infected plants as early as possible."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.banana_bacterial_wilt.recognise.1",
+        "pest.banana_bacterial_wilt.recognise.2",
+        "pest.banana_bacterial_wilt.recognise.3"
+      ],
+      "damage": "pest.banana_bacterial_wilt.damage",
+      "act_when": "pest.banana_bacterial_wilt.act_when",
+      "steps": {
+        "cultural": ["pest.banana_bacterial_wilt.step.cultural"],
+        "home_methods": ["pest.banana_bacterial_wilt.step.home.1"],
+        "biological": ["pest.banana_bacterial_wilt.step.biological"],
+        "chemical_last_resort": ["pest.banana_bacterial_wilt.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [],
+      "sources": [
+        "https://www.fao.org/newsroom/detail/Battling-a-banana-killer-in-East-Africa/en",
+        "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/caribbeantr4/02BananaDiseases.pdf"
+      ]
     },
     {
       "id": "potato_late_blight",
+      "category": "fungal_disease",
       "name_rw": "Indwara y'ibirayi (Late Blight)",
       "name_en": "Potato Late Blight",
       "crops": {
@@ -327,7 +796,51 @@
           "Plant with correct spacing so air can circulate.",
           "Remove infected plants and do not compost them."
         ]
-      }
+      },
+      "how_to_recognise": [
+        "pest.potato_late_blight.recognise.1",
+        "pest.potato_late_blight.recognise.2",
+        "pest.potato_late_blight.recognise.3"
+      ],
+      "damage": "pest.potato_late_blight.damage",
+      "act_when": "pest.potato_late_blight.act_when",
+      "steps": {
+        "cultural": ["pest.potato_late_blight.step.cultural"],
+        "home_methods": ["pest.potato_late_blight.step.home.1"],
+        "biological": ["pest.potato_late_blight.step.biological"],
+        "chemical_last_resort": ["pest.potato_late_blight.step.chemical"]
+      },
+      "safety": [
+        "shared.safety.1",
+        "shared.safety.2",
+        "shared.safety.3",
+        "shared.safety.4",
+        "shared.safety.5",
+        "shared.safety.6"
+      ],
+      "home_methods_note": "shared.home_limited_proof",
+      "chemical_options": [
+        {
+          "active_ingredient": "metalaxyl",
+          "example_use": "Protective fungicide spray for potato late blight (Plantwise / RAB).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        },
+        {
+          "active_ingredient": "mancozeb",
+          "example_use": "Protective fungicide spray for potato late blight (Plantwise / RAB).",
+          "dose": null,
+          "waiting_days_before_harvest": null,
+          "verified_by": null,
+          "verified_on": null
+        }
+      ],
+      "sources": [
+        "https://factsheetadmin.plantwise.org/Uploads/PDFs/20127801767.pdf",
+        "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20147800318"
+      ]
     }
   ]
 }
